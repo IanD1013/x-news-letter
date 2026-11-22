@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-11-22T08:04:47.211Z",
+  "generated_at": "2026-11-22T22:30:22.380Z",
   "posts": [
+    {
+      "id": "2124549720664383562",
+      "url": "https://x.com/kunchenguid/status/2124549720664383562",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-22T17:05:00.000Z",
+      "sort_at": "2026-11-22T17:05:00.000Z",
+      "text": "just published a deep dive video on how i use an important skill \"/vision\"\n\nif your agents keep asking you for decisions and your judgment is becoming a bottleneck, this is a solution that helped me tremendously\n\nYT link: https://youtu.be/X3bhjQbxnMg\n\nenjoy!",
+      "media": [
+        {
+          "id": "2124466406599389184",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2124466406599389184/vid/avc1/1920x1080/rODlYxXbFbL-qqSA.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2124466406599389184/img/pZbzlJnZaj5wfQuK.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 1662.9
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2124549720664383562",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 8,
+        "likes": 226,
+        "quotes": 0,
+        "views": 8213
+      },
+      "fetched_at": "2026-11-22T22:30:21.836Z"
+    },
     {
       "id": "2124338563932442781",
       "url": "https://x.com/kunchenguid/status/2124338563932442781",
@@ -3585,43 +3623,6 @@
         "views": 21304
       },
       "fetched_at": "2026-10-21T07:45:49.070Z"
-    },
-    {
-      "id": "2112718856594796624",
-      "url": "https://x.com/kunchenguid/status/2112718856594796624",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T01:33:22.000Z",
-      "sort_at": "2026-10-21T01:33:22.000Z",
-      "text": "here's the chart for wall time\n\n- again, grok 4.7 is very efficient at read-only tasks, but a lot worse when it comes to writing code\n\n- sonnet 5.5 is extremely fast. somehow it's a lot faster than sol despite taking about the same cost",
-      "media": [
-        {
-          "id": "2112718364640702464",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVHiKLLacAA7_mq.png?name=orig",
-          "thumbnail_url": null,
-          "width": 867,
-          "height": 477
-        }
-      ],
-      "quote": null,
-      "reply_to_id": "2112714875264979449",
-      "thread_root_id": "2112714875264979449",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "quotes": 1,
-        "views": 83
-      },
-      "fetched_at": "2026-10-21T01:40:07.552Z"
     }
   ]
 }
