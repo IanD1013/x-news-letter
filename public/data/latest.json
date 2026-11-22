@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-11-21T11:18:44.077Z",
+  "generated_at": "2026-11-22T00:23:32.014Z",
   "posts": [
+    {
+      "id": "2124297579219526013",
+      "url": "https://x.com/kunchenguid/status/2124297579219526013",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-22T00:23:05.000Z",
+      "sort_at": "2026-11-22T00:23:05.000Z",
+      "text": "4.5 years later, riemann hypothesis got solved\n\nbut so far openai hasn’t said a single thing about it, because it’s anthropic that solved it\n\nwhen can we set aside the differences and the ego, and just celebrate great achievements together as humankind?",
+      "media": [],
+      "quote": {
+        "id": "1488952117377126401",
+        "url": "https://x.com/sama/status/1488952117377126401",
+        "author": {
+          "screen_name": "sama",
+          "name": "Sam Altman",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg"
+        },
+        "created_at": "2022-02-02T19:07:02.000Z",
+        "text": "riemann hypothesis wen",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2124297579219526013",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": null
+      },
+      "fetched_at": "2026-11-22T00:23:31.286Z"
+    },
     {
       "id": "2124066583589077005",
       "url": "https://x.com/kunchenguid/status/2124066583589077005",
@@ -3590,34 +3629,6 @@
         "likes": 7,
         "quotes": 0,
         "views": 941
-      },
-      "fetched_at": "2026-10-21T01:40:07.552Z"
-    },
-    {
-      "id": "2112651927049970058",
-      "url": "https://x.com/kunchenguid/status/2112651927049970058",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-20T21:07:25.000Z",
-      "sort_at": "2026-10-20T21:07:25.000Z",
-      "text": "i just discovered my 9y old son and his friends all think AI = low effort = bad\n\nthey can tell a picture is AI generated, and they don't care how good it looks - \"that's just AI\"\n\nthey prefer to hand-draw much worse looking cards to each other and they love it",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2112651927049970058",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 48,
-        "reposts": 3,
-        "likes": 224,
-        "quotes": 5,
-        "views": 9250
       },
       "fetched_at": "2026-10-21T01:40:07.552Z"
     }
