@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-11-22T00:23:32.014Z",
+  "generated_at": "2026-11-22T08:04:47.211Z",
   "posts": [
+    {
+      "id": "2124338563932442781",
+      "url": "https://x.com/kunchenguid/status/2124338563932442781",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-22T03:05:56.000Z",
+      "sort_at": "2026-11-22T03:05:56.000Z",
+      "text": "can you confirm this greenlight includes using one orchestrator thread running claude that automate spawning child agy sessions without user interaction?\n\nif this is the truth, then the official TOS and a lot of the google developer forum responses are misinformation, because they contradict",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2124338563932442781",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 4,
+        "reposts": 2,
+        "likes": 43,
+        "quotes": 0,
+        "views": 3741
+      },
+      "fetched_at": "2026-11-22T08:04:46.703Z"
+    },
     {
       "id": "2124297579219526013",
       "url": "https://x.com/kunchenguid/status/2124297579219526013",
@@ -3592,43 +3620,6 @@
         "likes": 1,
         "quotes": 1,
         "views": 83
-      },
-      "fetched_at": "2026-10-21T01:40:07.552Z"
-    },
-    {
-      "id": "2112714875264979449",
-      "url": "https://x.com/kunchenguid/status/2112714875264979449",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T01:17:33.000Z",
-      "sort_at": "2026-10-21T01:17:33.000Z",
-      "text": "interesting data from my most recent 2000 real tasks\n\nall of these tasks' outcome got accepted by me, so consider them all successful. when a model didn't give me good results, i would get it to do more iterations until it succeeded\n\nthe main caveat is the \"plan\" bucket - if i didn't like a model's plan, i would sometimes just abandon it and it wouldn't show up here. sometimes i also explicitly ask astra / fable for difficult plans. so take the plan row with a grain of salt. the other rows are mostly randomized and fair\n\nreasoning effort was set at xhigh for plan, medium for others\n\nexplaining the task types:\n- research: these are mostly answering my questions\n- plan: these are technical planning. it could be designing a new feature, or reproducing a bug\n- implement: implementing an already defined spec\n- fix: fix a bug that's already reproduced\n\na few interesting signals:\n\n- sol 6.1 and sonnet 5.5 are almost exact equivalents, and they are both 5-10x more efficient at my implement and fix tasks than opus and astra\n\n- grok 4.7 is efficient at read-only tasks, but quite expensive for writing code - this is likely because of its high price point for cached tokens so long coding sessions become very costly\n\n- astra is a lot more expensive than opus 5.5, despite its token efficiency advantage. this is awkward because if sonnet matches sol, opus is better than astra, fable 5.5 is coming, and openai's subscription's $ value is getting cut in half, how do they compete?",
-      "media": [
-        {
-          "id": "2112708018450391040",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVHYv8na4AAswWO.png?name=orig",
-          "thumbnail_url": null,
-          "width": 842,
-          "height": 474
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2112714875264979449",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 4,
-        "reposts": 1,
-        "likes": 7,
-        "quotes": 0,
-        "views": 941
       },
       "fetched_at": "2026-10-21T01:40:07.552Z"
     }
