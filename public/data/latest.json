@@ -1,6 +1,84 @@
 {
-  "generated_at": "2026-11-22T22:30:22.380Z",
+  "generated_at": "2026-11-24T23:03:52.168Z",
   "posts": [
+    {
+      "id": "2125282481230565699",
+      "url": "https://x.com/kunchenguid/status/2125282481230565699",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-24T17:36:44.000Z",
+      "sort_at": "2026-11-24T17:36:44.000Z",
+      "text": "why would anyone question that heat can travel through a vacuum\n\nwhen you can literally look at the sun and feel how much heat is traveling to you?",
+      "media": [],
+      "quote": {
+        "id": "2117232243907125289",
+        "url": "https://x.com/broudsov/status/2117232243907125289",
+        "author": {
+          "screen_name": "broudsov",
+          "name": "Jan Broersen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2099231027650555913/VL6f3v6r_200x200.jpg"
+        },
+        "created_at": "2026-11-02T12:27:57.000Z",
+        "text": "My respect for Elon Musk has mostly vanished, but I still thought that at least he is a good engineer (Teslas are great cars). But that last bit also got a blow after hearing him say that it is easier to \"cool things down\" in space. The opposite is true. A vacuum is the best possible isolator. In space you can only dissipate heat through radiation. It is extremely unlikely these data centers in space will ever happen (and certainly not in our lifetimes).",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2125282481230565699",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 127,
+        "reposts": 12,
+        "likes": 2252,
+        "quotes": 7,
+        "views": 340664
+      },
+      "fetched_at": "2026-11-24T23:03:51.566Z"
+    },
+    {
+      "id": "2125083561611141274",
+      "url": "https://x.com/kunchenguid/status/2125083561611141274",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-24T04:26:17.000Z",
+      "sort_at": "2026-11-24T04:26:17.000Z",
+      "text": "tl;dr of the article is AI just solved the riemann hypothesis while no human could, and it's way harder than most of our industries' problems, so we have superintelligence\n\ntbh i don't buy this, and here's why - \n\nLLMs we have today are trained through two stages: pre-training and post-training. if you want a simple mental model - pre-training teaches wisdom, and post-training teaches behaviors\n\nsolving the riemann hypothesis is proof that our pre-training is already quite incredible, although i think even there we still have a lot more to do in terms of multi-modality and physical world modeling\n\npost-training however is quite a mess. i explained in many of my previous tweets the limitations of the current RLVR pipelines. it's why the same AI that can solve riemann hypothesis would still produce useless comments, bad test cases, and slop writing etc etc\n\nwhat we have is something highly intelligent in theory, but still suck at many real world tasks, because the behaviors required to do well in those tasks had to be taught one by one\n\nagentic coding, browser use, computer use, 3d modeling - each skill had to be trained in the labs through predefined RL environments. the models can't really learn these skills on the fly like how a 16yr-old human can learn how to drive with just a few days\n\nit doesn't look like we already have these fundamental problems figured out yet. and it's unclear that being able to solve the riemann hypothesis proves there are viable solutions to these unknowns\n\nall in all, i think what we have is already super exciting, but it's still early to say we have superintelligence figured out. what do you think? do you feel you have superintelligence at hand?",
+      "media": [],
+      "quote": {
+        "id": "2124636606959345776",
+        "url": "https://x.com/alexandr_wang/status/2124636606959345776",
+        "author": {
+          "screen_name": "alexandr_wang",
+          "name": "Alexandr Wang",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1631421210205749248/uohbT_40_200x200.jpg"
+        },
+        "created_at": "2026-11-22T22:50:15.000Z",
+        "text": "https://x.com/i/article/2124634870681063424",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2125083561611141274",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 36,
+        "reposts": 13,
+        "likes": 251,
+        "quotes": 0,
+        "views": 17862
+      },
+      "fetched_at": "2026-11-24T23:03:51.566Z"
+    },
     {
       "id": "2124549720664383562",
       "url": "https://x.com/kunchenguid/status/2124549720664383562",
@@ -3545,84 +3623,6 @@
         "views": 1459
       },
       "fetched_at": "2026-10-21T22:25:37.580Z"
-    },
-    {
-      "id": "2112761840044548172",
-      "url": "https://x.com/kunchenguid/status/2112761840044548172",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T04:24:10.000Z",
-      "sort_at": "2026-10-21T04:24:10.000Z",
-      "text": "Derek was my former manager, VP of eng at both MSFT and Atlassian\n\none of the most technical, forward thinking, hands-on eng leaders I’ve had the pleasure to work with\n\ngreat to see him sharing on X and definitely recommend as a high quality connection!",
-      "media": [],
-      "quote": {
-        "id": "2112588713419305324",
-        "url": "https://x.com/derekcheng/status/2112588713419305324",
-        "author": {
-          "screen_name": "derekcheng",
-          "name": "Derek Cheng",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1884724236302123008/zrhik4RK_200x200.jpg"
-        },
-        "created_at": "2026-10-20T16:56:13.000Z",
-        "text": "Hey everyone, I’m Derek. I lead engineering at Atlassian for Jira and Developer AI. I’ve been a builder most of my career at both startups and big tech. Grew up in Canada but now based in Seattle.\n\nI’ll start sharing more of what we’ve got cooking. Would love to connect - DMs are open or feel free to drop a question.",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2112761840044548172",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 9,
-        "reposts": 2,
-        "likes": 414,
-        "quotes": 0,
-        "views": 55007
-      },
-      "fetched_at": "2026-10-21T07:45:49.070Z"
-    },
-    {
-      "id": "2112739524036149506",
-      "url": "https://x.com/kunchenguid/status/2112739524036149506",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T02:55:29.000Z",
-      "sort_at": "2026-10-21T02:55:29.000Z",
-      "text": "wait.. what? permanent prompt caching for subscription users\n\ni suspect it’s not truly keeping the cache forever, but instead they know the probability of resuming an old conversation is close to zero so they’ll just eat the pricing difference when it happens",
-      "media": [],
-      "quote": {
-        "id": "2112712984644784534",
-        "url": "https://x.com/thsottiaux/status/2112712984644784534",
-        "author": {
-          "screen_name": "thsottiaux",
-          "name": "Tibo",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg"
-        },
-        "created_at": "2026-10-21T01:10:02.000Z",
-        "text": "Day 16/\n\nYou can now cache for 12h in the API and for logged in users across Codex & Work we keep cache forever and you don’t have any penalty for coming back to an old conversation or resuming after a few hours and are now guaranteed to hit the cache.",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2112739524036149506",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 35,
-        "reposts": 4,
-        "likes": 350,
-        "quotes": 1,
-        "views": 21304
-      },
-      "fetched_at": "2026-10-21T07:45:49.070Z"
     }
   ]
 }
