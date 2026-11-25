@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-11-24T23:03:52.168Z",
+  "generated_at": "2026-11-25T17:21:47.659Z",
   "posts": [
+    {
+      "id": "2125378087689068798",
+      "url": "https://x.com/kunchenguid/status/2125378087689068798",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-24T23:56:38.000Z",
+      "sort_at": "2026-11-24T23:56:38.000Z",
+      "text": "i'm now pretty convinced that one of the most important metrics to watch out for in your codebases when most work is done by agents is -\n\nmedian $ cost per task\n\nthis screenshot is one of my recent codebases which grew from 100k to 1M lines of code over the past month from intense development\n\nthe median $ cost of a task kept growing as well. and each time i noticed it was rising, i did some analysis to understand why, and did optimizations to drive it back down\n\nmy task cost is actually pretty high because the repo is a cross-platform app and most features need to work on mac, linux, windows, and mobile\n\ni'm reasonably happy that the cost only rose by 70% when the codebase is now 10x complexity. it wouldn't have been possible without lots of optimizations, because agents by default don't care about long term maintainability (explained in a previous tweet)\n\nif i had left it unchecked, every task would have become a lot slower and more costly, and i wouldn't have been able to keep the pace of development\n\na prompt you can use to start understanding what's happening with your work -\n\n\"look at my past month's agent sessions' usage stats in this codebase to calculate a 7d sliding window median $ cost per task and report it as a chart\"",
+      "media": [
+        {
+          "id": "2125376612917182464",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HX7axMraAAATRPe.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1165,
+          "height": 481
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2125378087689068798",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 40,
+        "reposts": 11,
+        "likes": 254,
+        "quotes": 1,
+        "views": 13126
+      },
+      "fetched_at": "2026-11-25T17:21:46.886Z"
+    },
     {
       "id": "2125282481230565699",
       "url": "https://x.com/kunchenguid/status/2125282481230565699",
@@ -3569,58 +3606,6 @@
         "likes": 28,
         "quotes": 0,
         "views": 3832
-      },
-      "fetched_at": "2026-10-21T22:25:37.580Z"
-    },
-    {
-      "id": "2112795764409745415",
-      "url": "https://x.com/ssbrouhard/status/2112795764409745415",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "ssbrouhard",
-        "name": "Stephen Brouhard",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2010747252386447360/IjlE-wY9_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-10-21T06:38:58.000Z",
-      "sort_at": "2026-10-21T19:09:33.000Z",
-      "text": "Tripwire @bot \n\nI built a security watcher grok bot. It's called Tripwire, and I just published it as a free template.\n\nIt doesn't spam you with every CVE. It learns your actual stack (repos, hosting, domains, accounts, devices) and only speaks up when something touches you.\n\nWhat it watches:\n- actively exploited vulns (CISA KEV, EPSS, NVD/GHSA, vendor advisories)\n- certificate transparency for your domains, plus CA distrust events\n- breaches for your emails and domains\n- scams and lookalike domains\n- leaked keys and permission creep in your bot setup\n\nSkills it ships with:\n- stack-inventory: a read-only map of your repos, hosting, domains, accounts, devices and bots\n- vuln-triage: checks whether a new vuln or breach affects you, how urgent it is, and how to alert you\n- cert-watch: certificate transparency, CA distrust, and lookalike domain checks\n- incident-playbooks: the next 3 steps for a leaked key, an RCE, a bad dependency, a distrusted CA, a lost phone, an account takeover, phishing or prompt injection\n- getting-started: a 5-question setup chat\n\nHow it works:\n- confirms each item with two independent sources and labels rumors as unconfirmed\n- critical issues come to you right away, any hour\n- everything else goes into one quiet summary\n- every alert says what happened, whether you're affected, the next 3 steps, and the deadline\n- read-only everywhere, so it never patches or changes anything for you\n\nIt checks 3x a day and refreshes your inventory weekly. You get a Monday roundup, plus monthly device and backup checks and a quarterly 2FA audit.\n\nOn day one it flagged a site of mine running PHP that needed a patch before an embargoed fix dropped.\n\nGrab it here:\nhttps://x.ai/bot/XoYfr_5me3IicLxWfpP3n",
-      "media": [
-        {
-          "id": "2112794545452675072",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVInce0W8AAZZsr.png?name=orig",
-          "thumbnail_url": null,
-          "width": 506,
-          "height": 260
-        }
-      ],
-      "quote": {
-        "id": "2112744580315816270",
-        "url": "https://x.com/theonejvo/status/2112744580315816270",
-        "author": {
-          "screen_name": "theonejvo",
-          "name": "Jamieson O'Reilly",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1998364954471333888/YabDL8aN_200x200.jpg"
-        },
-        "created_at": "2026-10-21T03:15:35.000Z",
-        "text": "In the last 24 hours alone, I've seen.\n\n1. iPhone 11 through 16 are apparently vulnerable to remote attacks.  \n\n2. SSL certificates are broken until browsers remove eMudhra CA.  \n\n3. PHP RCE (php2shell)\n\nOne is a leaked remote unlock capability for the most common phones on the planet. \n\nOne is a broken link in the certificate authority system that underpins the entire encrypted web and another is a core language vulnerability that affects a huge fraction of the internet’s servers.\n\nThis is the pace now. \n\nAI does not have to \"take over\" for the environment to become unmanageable by traditional human processes. It only has to make discovery, weaponisation, and automation faster than the average organisation’s inventory, patching, and monitoring cycle. \n\nIf your plan was still \"wait and see how AI plays out in security,\" I hope you have loyal religiously loyal customers and a hell of an insurance policy.\n\nInventory what you run (especially PHP and anything that trusts public CAs), prepare to patch at the speed these things now appear, and start treating AI-assisted detection and response as table stakes rather than a future project. \n\nThe window for comfortable observation is closed.",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2112795764409745415",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 4,
-        "reposts": 2,
-        "likes": 9,
-        "quotes": 1,
-        "views": 1459
       },
       "fetched_at": "2026-10-21T22:25:37.580Z"
     }
