@@ -2,6 +2,94 @@
   "month": "2026-11",
   "posts": [
     {
+      "id": "2126418280906940789",
+      "url": "https://x.com/kunchenguid/status/2126418280906940789",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-27T20:49:59.000Z",
+      "sort_at": "2026-11-27T20:49:59.000Z",
+      "text": "a big gemini come back is imminent! \n\nhttps://github.com/earendil-works/pi/pull/12614",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126418280906940789",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 71,
+        "quotes": 0,
+        "views": 5294
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
+    {
+      "id": "2126380789638254999",
+      "url": "https://x.com/theSSHHIP/status/2126380789638254999",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "theSSHHIP",
+        "name": "SSHHIP",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2080747283931664385/XdT4pm_w_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-11-27T18:21:01.000Z",
+      "sort_at": "2026-11-27T20:49:58.000Z",
+      "text": "SSHHIP is doing a Black Friday sale with 50% OFF today through Monday\n\nLock in the lifetime purchase at half price!",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126380789638254999",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 0,
+        "quotes": 0,
+        "views": 527
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
+    {
+      "id": "2126194746037338180",
+      "url": "https://x.com/kunchenguid/status/2126194746037338180",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-27T06:01:44.000Z",
+      "sort_at": "2026-11-27T06:01:44.000Z",
+      "text": "before agents, when you get a new idea, it's almost always better to put it into a backlog, then occasionally prioritize the backlog to make sure you are working on the most impactful thing\n\nwith agents, it's almost always better to get it done right away when the idea is still fresh, when you still have the right memory and context about the real intent and requirements\n\ni think many experienced product builders will have to go through this transition - it's very counter-intuitive",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126194746037338180",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 71,
+        "reposts": 17,
+        "likes": 368,
+        "quotes": 10,
+        "views": 16302
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
+    {
       "id": "2125378087689068798",
       "url": "https://x.com/kunchenguid/status/2125378087689068798",
       "creator": "kunchenguid",

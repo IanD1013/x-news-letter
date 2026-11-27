@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-11-25T17:21:47.659Z",
+  "generated_at": "2026-11-27T22:04:14.151Z",
   "posts": [
+    {
+      "id": "2126418280906940789",
+      "url": "https://x.com/kunchenguid/status/2126418280906940789",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-27T20:49:59.000Z",
+      "sort_at": "2026-11-27T20:49:59.000Z",
+      "text": "a big gemini come back is imminent! \n\nhttps://github.com/earendil-works/pi/pull/12614",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126418280906940789",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 71,
+        "quotes": 0,
+        "views": 5294
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
+    {
+      "id": "2126380789638254999",
+      "url": "https://x.com/theSSHHIP/status/2126380789638254999",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "theSSHHIP",
+        "name": "SSHHIP",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2080747283931664385/XdT4pm_w_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-11-27T18:21:01.000Z",
+      "sort_at": "2026-11-27T20:49:58.000Z",
+      "text": "SSHHIP is doing a Black Friday sale with 50% OFF today through Monday\n\nLock in the lifetime purchase at half price!",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126380789638254999",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 0,
+        "quotes": 0,
+        "views": 527
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
+    {
+      "id": "2126194746037338180",
+      "url": "https://x.com/kunchenguid/status/2126194746037338180",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-27T06:01:44.000Z",
+      "sort_at": "2026-11-27T06:01:44.000Z",
+      "text": "before agents, when you get a new idea, it's almost always better to put it into a backlog, then occasionally prioritize the backlog to make sure you are working on the most impactful thing\n\nwith agents, it's almost always better to get it done right away when the idea is still fresh, when you still have the right memory and context about the real intent and requirements\n\ni think many experienced product builders will have to go through this transition - it's very counter-intuitive",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126194746037338180",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 71,
+        "reposts": 17,
+        "likes": 368,
+        "quotes": 10,
+        "views": 16302
+      },
+      "fetched_at": "2026-11-27T22:04:13.692Z"
+    },
     {
       "id": "2125378087689068798",
       "url": "https://x.com/kunchenguid/status/2125378087689068798",
@@ -3472,142 +3560,6 @@
         "views": 80303
       },
       "fetched_at": "2026-10-22T13:52:22.554Z"
-    },
-    {
-      "id": "2113052559397245146",
-      "url": "https://x.com/kunchenguid/status/2113052559397245146",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T23:39:23.000Z",
-      "sort_at": "2026-10-21T23:39:23.000Z",
-      "text": "poll result on why people haven't adopted personal agents\n\ni suspect all the other 3 reasons are solvable, but looks like most people simply don't see real need for having an agent handle their personal life\n\nis consumer-facing personal agent all a bubble?",
-      "media": [
-        {
-          "id": "2113051507314876416",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVMRJoWbYAABxOQ.png?name=orig",
-          "thumbnail_url": null,
-          "width": 589,
-          "height": 192
-        }
-      ],
-      "quote": {
-        "id": "2112372460125569207",
-        "url": "https://x.com/kunchenguid/status/2112372460125569207",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-10-20T02:36:55.000Z",
-        "text": "something i’m very curious about\n\nif you tried personal agents but it didn’t stick with you, what was the main reason?\n\n(comment if it’s some other reasons)",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2113052559397245146",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 25,
-        "reposts": 0,
-        "likes": 12,
-        "quotes": 0,
-        "views": 2092
-      },
-      "fetched_at": "2026-10-22T01:35:12.853Z"
-    },
-    {
-      "id": "2112992485823914355",
-      "url": "https://x.com/kunchenguid/status/2112992485823914355",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T19:40:40.000Z",
-      "sort_at": "2026-10-21T19:40:40.000Z",
-      "text": "it’s interesting how anthropic has the best model yet slowest to market with a personal agent that shows no clear differentiation \n\nwhy do you think that’s the case?",
-      "media": [],
-      "quote": {
-        "id": "2112984664256241837",
-        "url": "https://x.com/claudeai/status/2112984664256241837",
-        "author": {
-          "screen_name": "claudeai",
-          "name": "Claude",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
-        },
-        "created_at": "2026-10-21T19:09:35.000Z",
-        "text": "We’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent.\n\nIt comes to you with what needs your attention, completes tasks you ask of it, keeps working when you step away, and checks with you before it acts on your behalf.",
-        "media": [
-          {
-            "id": "2112982862186106880",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2112982862186106880/vid/avc1/640x360/L7zosiEUW76tqYr-.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/media/HVLUnMDWsAAn7Pw.png",
-            "width": 1920,
-            "height": 1080,
-            "duration": 100.01
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2112992485823914355",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 119,
-        "reposts": 3,
-        "likes": 158,
-        "quotes": 4,
-        "views": 24201
-      },
-      "fetched_at": "2026-10-21T22:25:37.580Z"
-    },
-    {
-      "id": "2112984659953152284",
-      "url": "https://x.com/kunchenguid/status/2112984659953152284",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-21T19:09:34.000Z",
-      "sort_at": "2026-10-21T19:09:34.000Z",
-      "text": "interesting read walking through a practical example of building a reasonably polished app with ~1hr of human time\n\nnot sure how i feel about “shotgun prompting” though! what i like to do is “ramble prompting” with voice 😄",
-      "media": [],
-      "quote": {
-        "id": "2112979178526323056",
-        "url": "https://x.com/CalvinGrunewald/status/2112979178526323056",
-        "author": {
-          "screen_name": "CalvinGrunewald",
-          "name": "Calvin Grunewald",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2093393722239238144/XJUFuKIl_200x200.jpg"
-        },
-        "created_at": "2026-10-21T18:47:48.000Z",
-        "text": "New blog post is out! This provides a good example of how I work these days on a piece of low-consequence, personal software. I cover two concepts that might be interesting to you:\n\n1. Shotgun prompting: the idea here is to get what you want with a lot of short, direct fast prompts that are mostly subconscious (thinking fast instead of slow) so you can focus on other things. \n\n2. Building the system that lets an agent drive: the idea here is to build in a mechanism to make it very easy for your agents to use the software. This is different than embedding an agent.\n\nStet is a markdown editor - it's like iaWriter, but free and has a bunch of features I want (like posting to Substack, vim keybindings, and suggestion editing). I hope the techniques I used to build it are useful, or maybe you find Stet useful too!\n\nhttps://open.substack.com/pub/thebuildingmachine/p/stet-shotgunning-an-editor-my-agents?r=2pj09&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2112984659953152284",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 28,
-        "quotes": 0,
-        "views": 3832
-      },
-      "fetched_at": "2026-10-21T22:25:37.580Z"
     }
   ]
 }
