@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-11-27T22:04:14.151Z",
+  "generated_at": "2026-11-29T02:13:43.591Z",
   "posts": [
+    {
+      "id": "2126747023345082733",
+      "url": "https://x.com/kunchenguid/status/2126747023345082733",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-28T18:36:18.000Z",
+      "sort_at": "2026-11-28T18:36:18.000Z",
+      "text": "knowing how to remove bad code is becoming more important than knowing how to write good ones",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2126747023345082733",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 34,
+        "reposts": 8,
+        "likes": 224,
+        "quotes": 1,
+        "views": 8769
+      },
+      "fetched_at": "2026-11-29T02:13:42.455Z"
+    },
     {
       "id": "2126418280906940789",
       "url": "https://x.com/kunchenguid/status/2126418280906940789",
@@ -3530,34 +3558,6 @@
         "likes": 388,
         "quotes": 0,
         "views": 17374
-      },
-      "fetched_at": "2026-10-22T13:52:22.554Z"
-    },
-    {
-      "id": "2113093967135072373",
-      "url": "https://x.com/kunchenguid/status/2113093967135072373",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-22T02:23:55.000Z",
-      "sort_at": "2026-10-22T02:23:55.000Z",
-      "text": "see - if eMudhra was chinese, they would never have picked number 4 as their private key",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2113093967135072373",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 62,
-        "reposts": 186,
-        "likes": 4130,
-        "quotes": 25,
-        "views": 80303
       },
       "fetched_at": "2026-10-22T13:52:22.554Z"
     }
