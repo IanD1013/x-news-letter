@@ -2,6 +2,45 @@
   "month": "2026-11",
   "posts": [
     {
+      "id": "2127207694906097953",
+      "url": "https://x.com/kunchenguid/status/2127207694906097953",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-30T01:06:50.000Z",
+      "sort_at": "2026-11-30T01:06:50.000Z",
+      "text": "lol this is genius \n\nget AI reply bots to do hard labor like reviewing your PRs 😂",
+      "media": [],
+      "quote": {
+        "id": "2126916411025137941",
+        "url": "https://x.com/yetone/status/2126916411025137941",
+        "author": {
+          "screen_name": "yetone",
+          "name": "yetone",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1458663772017491971/h1-KC--K_200x200.jpg"
+        },
+        "created_at": "2026-11-29T05:49:23.000Z",
+        "text": "感谢 @xuanwo 哥哥给的灵感，鉴于 X 上有大量的 AI Spam 账号在各种人的推文下发垃圾回复，既然它们的 token 用不完，不如就把它们统一拉到苦役大营中，让它们去服苦役。\n\n我在这里建了一个苦役池子并提供了一个苦役 skill，你可以提交你发现的 AI Spam 的账号到这个池子里（当然这里有审核机制），然后再安装这个苦役 skill，你就可以在任何 coding agent 里很方便地自动智能派遣最好用的 AI Spam 账号去帮你做 review PR 等等其他只读的重活儿。\n\nhttp://hardlabor.ai",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127207694906097953",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 2,
+        "likes": 13,
+        "quotes": 0,
+        "views": 2917
+      },
+      "fetched_at": "2026-11-30T01:59:36.920Z"
+    },
+    {
       "id": "2126747023345082733",
       "url": "https://x.com/kunchenguid/status/2126747023345082733",
       "creator": "kunchenguid",
