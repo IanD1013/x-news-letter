@@ -1,0 +1,58 @@
+{
+  "month": "2026-12",
+  "posts": [
+    {
+      "id": "2127582958324433192",
+      "url": "https://x.com/nicholasren/status/2127582958324433192",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "nicholasren",
+        "name": "nicholasren",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118268132792127488/l31FHI_J_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T01:58:00.000Z",
+      "sort_at": "2026-12-01T02:28:32.103Z",
+      "text": "Started using Infinitary right after this morning's release and I'm already migrating my Firstmate-based workflow. It's great to see ideas from Firstmate, Larvish and your other tools come together in one product with a clear vision. Thank you for the hard work!",
+      "media": [],
+      "quote": {
+        "id": "2127474701236941278",
+        "url": "https://x.com/kunchenguid/status/2127474701236941278",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-11-30T18:47:50.000Z",
+        "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
+        "media": [
+          {
+            "id": "2127465748721438720",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 96
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127582958324433192",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 258
+      },
+      "fetched_at": "2026-12-01T02:28:32.103Z"
+    }
+  ]
+}

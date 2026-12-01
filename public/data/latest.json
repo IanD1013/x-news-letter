@@ -1,6 +1,163 @@
 {
-  "generated_at": "2026-11-30T01:59:37.454Z",
+  "generated_at": "2026-12-01T02:28:32.878Z",
   "posts": [
+    {
+      "id": "2127582958324433192",
+      "url": "https://x.com/nicholasren/status/2127582958324433192",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "nicholasren",
+        "name": "nicholasren",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2118268132792127488/l31FHI_J_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T01:58:00.000Z",
+      "sort_at": "2026-12-01T02:28:32.103Z",
+      "text": "Started using Infinitary right after this morning's release and I'm already migrating my Firstmate-based workflow. It's great to see ideas from Firstmate, Larvish and your other tools come together in one product with a clear vision. Thank you for the hard work!",
+      "media": [],
+      "quote": {
+        "id": "2127474701236941278",
+        "url": "https://x.com/kunchenguid/status/2127474701236941278",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-11-30T18:47:50.000Z",
+        "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
+        "media": [
+          {
+            "id": "2127465748721438720",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 96
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127582958324433192",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 258
+      },
+      "fetched_at": "2026-12-01T02:28:32.103Z"
+    },
+    {
+      "id": "2127474719096246497",
+      "url": "https://x.com/kunchenguid/status/2127474719096246497",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-30T18:47:54.000Z",
+      "sort_at": "2026-11-30T18:47:54.000Z",
+      "text": "Infinitary is free and open source\n\nThat is core to my mission. I hope it helps as many people as possible to gain the leverage they need, to achieve their full potential\n\nDownloads: https://getinfinitary.com\nRepo: https://github.com/infinitary-labs/infinitary-apps \nFollow on X: @getinfinitary",
+      "media": [],
+      "quote": null,
+      "reply_to_id": "2127474717649227930",
+      "thread_root_id": "2127474717649227930",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 4,
+        "likes": 150,
+        "quotes": 1,
+        "views": 4559
+      },
+      "fetched_at": "2026-12-01T02:28:32.103Z"
+    },
+    {
+      "id": "2127474717649227930",
+      "url": "https://x.com/kunchenguid/status/2127474717649227930",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-30T18:47:53.000Z",
+      "sort_at": "2026-11-30T18:47:53.000Z",
+      "text": "Infinitary thinks fast and slow\n\nIt's designed with System One models like Jev as a core primitive to make many parts of the experience fast and intelligent, while leaving it to the LLMs to work out the meaty problems -",
+      "media": [
+        {
+          "id": "2127472138965884930",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127472138965884930/vid/avc1/1920x1080/k_JpPZSIu_9XMGdN.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127472138965884930/img/DWR509C2nYkSbZM0.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 34
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2127474715921109040",
+      "thread_root_id": "2127474717649227930",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 25,
+        "quotes": 0,
+        "views": 4010
+      },
+      "fetched_at": "2026-12-01T02:28:32.103Z"
+    },
+    {
+      "id": "2127474701236941278",
+      "url": "https://x.com/kunchenguid/status/2127474701236941278",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-11-30T18:47:50.000Z",
+      "sort_at": "2026-11-30T18:47:50.000Z",
+      "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
+      "media": [
+        {
+          "id": "2127465748721438720",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 96
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127474701236941278",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 113,
+        "reposts": 69,
+        "likes": 897,
+        "quotes": 26,
+        "views": 53379
+      },
+      "fetched_at": "2026-12-01T02:28:32.103Z"
+    },
     {
       "id": "2127207694906097953",
       "url": "https://x.com/kunchenguid/status/2127207694906097953",
@@ -3410,167 +3567,6 @@
         "views": 4150
       },
       "fetched_at": "2026-10-24T07:22:51.671Z"
-    },
-    {
-      "id": "2113846773991285208",
-      "url": "https://x.com/kunchenguid/status/2113846773991285208",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-24T04:15:18.000Z",
-      "sort_at": "2026-10-24T04:15:18.000Z",
-      "text": "omg it’s true\n\nbest of luck @trq212 excited to see what you are up to next!",
-      "media": [],
-      "quote": {
-        "id": "2113844051938054167",
-        "url": "https://x.com/trq212/status/2113844051938054167",
-        "author": {
-          "screen_name": "trq212",
-          "name": "Thariq",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_200x200.jpg"
-        },
-        "created_at": "2026-10-24T04:04:29.000Z",
-        "text": "I’ve left Anthropic after more than a year of working on Claude Code and seeing it scale larger than I ever imagined.\n\nI have really loved working at Ant and believe deeply in the mission, and most of all, the idea of a race to the top.\n\nThe idea that if we work hard and responsibly, we can raise the bar and inspire others to great outcomes. And if we all push each other to be better, things can be radically good. I will carry the spirit of this with me forever.\n\nMy colleagues at Anthropic are the most talented, thoughtful, competent, and earnest people I have ever met. I am glad they are at the wheel and trust them deeply.\n\nTo the community on X, thank you for everything. You’ve made this the most fun (and sometimes stressful) job I’ve ever had.\n\nFor me, it is time for a bit of a break before diving into something new.\n\nIf you want more excellent Claude Code content, you should follow @addyosmani , @lydiahallie, @_catwu, @ClaudeDevs  and of course @bcherny who started it all.",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2113846773991285208",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 2,
-        "reposts": 1,
-        "likes": 113,
-        "quotes": 0,
-        "views": 20351
-      },
-      "fetched_at": "2026-10-24T07:22:51.671Z"
-    },
-    {
-      "id": "2113773744925921289",
-      "url": "https://x.com/kunchenguid/status/2113773744925921289",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-23T23:25:07.000Z",
-      "sort_at": "2026-10-23T23:25:07.000Z",
-      "text": "totally agree minimizing human attention is the key unlock now and moving forward\n\nthis view from calvin on workflow changes correlating with productivity gain is also quite interesting - i think mine was similar\n\nmy step function gains came from:\n- overnight loops (gnhf)\n- adversarial review, validation and risk assessment (no-mistakes)\n- interactive artifacts for planning (lavish-axi)\n- use an agent to orchestrate agents (firstmate)\n- remote ssh setup (sshhip)",
-      "media": [
-        {
-          "id": "2113772484604641280",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVWg4CDawAAQ7Mo.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 1040,
-          "height": 587
-        }
-      ],
-      "quote": {
-        "id": "2113757494015410598",
-        "url": "https://x.com/CalvinGrunewald/status/2113757494015410598",
-        "author": {
-          "screen_name": "CalvinGrunewald",
-          "name": "Calvin Grunewald",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2093393722239238144/XJUFuKIl_200x200.jpg"
-        },
-        "created_at": "2026-10-23T22:20:32.000Z",
-        "text": "Sharing an update on my agentic workflow! \n\nToday, there are only two REAL bottlenecks left in software development. Compute and Human Attention. Not PRs, Planning, CI/CD. Those aren't real bottlenecks. You only think they are because they consume your Human Attention.\n\nYou can solve the Compute problem by throwing money at it. You can solve the Human Attention problem by throwing Compute at it.\n\nI reframed my workflow optimization around minimizing places that need my attention (and continue to do so). This blog post talks about my new setup. \n\nI hope...\n\nhttps://open.substack.com/pub/thebuildingmachine/p/my-new-agentic-workflow?r=2pj09&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2113773744925921289",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 8,
-        "reposts": 5,
-        "likes": 76,
-        "quotes": 0,
-        "views": 4704
-      },
-      "fetched_at": "2026-10-24T01:39:45.918Z"
-    },
-    {
-      "id": "2113535815133561271",
-      "url": "https://x.com/kunchenguid/status/2113535815133561271",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-23T07:39:40.000Z",
-      "sort_at": "2026-10-23T07:39:40.000Z",
-      "text": "when my firstmate grok bot orchestrates work through other bots, it would observe how those bots did their work, catch their mistakes and inefficiencies, and automatically improve their instructions\n\nlink to import to your grok bot: https://x.ai/bot/__4FfrkUdvpdMk6-LKg5r",
-      "media": [
-        {
-          "id": "2113534197059190784",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVTIJ3xagAAmjqV.png?name=orig",
-          "thumbnail_url": null,
-          "width": 581,
-          "height": 368
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2113535815133561271",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 15,
-        "reposts": 1,
-        "likes": 67,
-        "quotes": 1,
-        "views": 5286
-      },
-      "fetched_at": "2026-10-23T13:32:31.590Z"
-    },
-    {
-      "id": "2113488697178141083",
-      "url": "https://x.com/kunchenguid/status/2113488697178141083",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-10-23T04:32:26.000Z",
-      "sort_at": "2026-10-23T04:32:26.000Z",
-      "text": "i just got into Rex beta, so... firstmate now has full support for Rex! \n\nif you are using Rex, this is the most advanced chief of staff agent distro that allows you to talk to a single agent that orchestrates your entire crew across your projects and machines\n\nhttps://github.com/kunchenguid/firstmate\n\nfree oss, dead simple to use - literally just clone the repo and launch your agent harness in it. supports claude code, codex, pi, opencode, grok build, cursor cli and many other harnesses\n\nbesides Rex, it also works with other existing session managers like herdr, tmux, cmux, orca",
-      "media": [
-        {
-          "id": "2113486717043048448",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HVSc-K7bgAA8opb.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 2550,
-          "height": 1352
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2113488697178141083",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 26,
-        "reposts": 4,
-        "likes": 123,
-        "quotes": 2,
-        "views": 9392
-      },
-      "fetched_at": "2026-10-23T07:38:51.502Z"
     }
   ]
 }
