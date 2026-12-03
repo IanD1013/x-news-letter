@@ -2,6 +2,546 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2128339223564689486",
+      "url": "https://x.com/kunchenguid/status/2128339223564689486",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-03T04:03:08.000Z",
+      "sort_at": "2026-12-03T04:03:08.000Z",
+      "text": "i don’t have a software factory\n\n16,225 commits, a 258-day streak, Top 0.5% of devs. https://git-wrapped.com/profiles/kunchenguid?theme=3",
+      "media": [
+        {
+          "id": "2128339220834181120",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYlhPrNaYAAVD7o.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128339223564689486",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 27,
+        "reposts": 3,
+        "likes": 131,
+        "quotes": 0,
+        "views": 9097
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2128321589561405453",
+      "url": "https://x.com/kunchenguid/status/2128321589561405453",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-03T02:53:03.000Z",
+      "sort_at": "2026-12-03T02:53:03.000Z",
+      "text": "planning on recording a video of how i do real work in @getinfinitary soon! \n\ni have some ideas, but curious what you all think would be most interesting to show\n\nwhat should i build, and what would be the most helpful to explain?",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128321589561405453",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 48,
+        "reposts": 4,
+        "likes": 190,
+        "quotes": 0,
+        "views": 7685
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2128100869908607094",
+      "url": "https://x.com/TomasMann1878/status/2128100869908607094",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "TomasMann1878",
+        "name": "Tom Mann",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116194822998417408/m1Can8e__200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-02T12:16:00.000Z",
+      "sort_at": "2026-12-03T02:53:02.000Z",
+      "text": "@kunchenguid cooked so hard with Infinitary \n\nI need a few days to stress-test it, but I honestly think this is the ADE 2.0 \n\nNo more threads, no more babysitting\n\nINSTEAD: \n\nProactive agents and Generative UI \n\nEveryone should try it and take notes \n\nhttps://github.com/AnalystTom/infinitary-apps",
+      "media": [
+        {
+          "id": "2128069801528426496",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYhsNaFWgAAaytN.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3440,
+          "height": 2014
+        },
+        {
+          "id": "2128069902565036032",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYhsTSeW0AAaB3y.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3450,
+          "height": 2016
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128100869908607094",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 15,
+        "quotes": 0,
+        "views": 2676
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2128216380533256478",
+      "url": "https://x.com/kunchenguid/status/2128216380533256478",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-02T19:55:00.000Z",
+      "sort_at": "2026-12-02T19:55:00.000Z",
+      "text": "i'm lowkey a little scared of newer LLMs getting faster without being wiser\n\nif that happens, they'll bring back problems and decisions that need our attention at a much higher volume",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128216380533256478",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 24,
+        "reposts": 5,
+        "likes": 122,
+        "quotes": 1,
+        "views": 7767
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2128033127117533359",
+      "url": "https://x.com/zevtnax/status/2128033127117533359",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "zevtnax",
+        "name": "Mrigank Krishan",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103905350399459328/7sGd8_BV_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-02T07:46:49.000Z",
+      "sort_at": "2026-12-02T19:54:59.000Z",
+      "text": "Just tried @getinfinitary. Love the studio idea from @kunchenguid! It clubs together some great concepts I've been using myself in various ways:\n\n- an agent to orchestrate other agents, aka firstmate\n- an interactive UI instead of chat (Kun's lavish). Chat is very limited, especially with long tasks\n- a graph-based knowledge base\n- a durable task store\n- remote development. my workload is usually split across different machines.\n- the studio itself is buildable, e.g. just ask your agent to add a custom panel",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128033127117533359",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1868
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2128010400528802092",
+      "url": "https://x.com/kunchenguid/status/2128010400528802092",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-02T06:16:30.000Z",
+      "sort_at": "2026-12-02T06:16:30.000Z",
+      "text": "somehow people chose a terrible term “software factory” to describe the evolution that’s happening - it never excited me\n\na factory is a place to mass produce the same thing over and over again. is that what we’re building? hell no\n\nand i finally just found the right term to describe how we want to work with AI\n\nwe want a studio\n\na place that’s clean, quiet and peaceful. a place for artists and craftsmen to focus, to let their mind wander, to shape and express their vision, and bring it to life\n\nAI should help remove what’s unpleasant, boring, or noisy, not adding more to it\n\nif you feel sweaty all the time working with AI, perhaps it’s because you put yourself into a factory\n\nstop making a factory. it should be a studio",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128010400528802092",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 58,
+        "reposts": 16,
+        "likes": 360,
+        "quotes": 9,
+        "views": 16686
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127866049219743951",
+      "url": "https://x.com/kunchenguid/status/2127866049219743951",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-01T20:42:54.000Z",
+      "sort_at": "2026-12-01T20:42:54.000Z",
+      "text": "when this was first built, an early alpha user broke the app by prompting infinitary to make music of a special taste\n\nnow infinitary can generate hard techno without a problem",
+      "media": [],
+      "quote": null,
+      "reply_to_id": "2127863060773937565",
+      "thread_root_id": "2127863060773937565",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4,
+        "quotes": 0,
+        "views": 1477
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127849302785487342",
+      "url": "https://x.com/girlprog_/status/2127849302785487342",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "girlprog_",
+        "name": "girlProg",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1900924840061652992/2AD-RJ54_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T19:36:21.000Z",
+      "sort_at": "2026-12-01T20:42:53.000Z",
+      "text": "I must say i am loving @getinfinitary   \nTheres a lack of noise it feels. \nAmazing work @kunchenguid \nFirst of its kind!",
+      "media": [
+        {
+          "id": "2127849284720574465",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYejpo9WwAEZHQ4.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2048,
+          "height": 2024
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127849302785487342",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 1516
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127863060773937565",
+      "url": "https://x.com/kunchenguid/status/2127863060773937565",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-01T20:31:02.000Z",
+      "sort_at": "2026-12-01T20:31:02.000Z",
+      "text": "a good agent harness should be able to procedurally generate its own ambient music, with beats aligned to your agent activities",
+      "media": [],
+      "quote": {
+        "id": "2127862357837967409",
+        "url": "https://x.com/getinfinitary/status/2127862357837967409",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-01T20:28:14.000Z",
+        "text": "did you know - \n\nInfinitary can play procedurally generated ambient music while you work, and you can also prompt your own music?",
+        "media": [
+          {
+            "id": "2127861838193078272",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2127861838193078272/vid/avc1/1080x1350/JE8ry3wQ-vjtgw6s.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127861838193078272/img/nwYsxWMLdwZj-L0r.jpg",
+            "width": 1080,
+            "height": 1350,
+            "duration": 22.35
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127863060773937565",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 11,
+        "reposts": 3,
+        "likes": 82,
+        "quotes": 0,
+        "views": 7013
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127844855535829304",
+      "url": "https://x.com/kunchenguid/status/2127844855535829304",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-01T19:18:41.000Z",
+      "sort_at": "2026-12-01T19:18:41.000Z",
+      "text": "jeff bezos: here's a 1.1T param model. go nuts\n\nme:",
+      "media": [
+        {
+          "id": "2127844553843761152",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYefWREbYAAy576.png?name=orig",
+          "thumbnail_url": null,
+          "width": 811,
+          "height": 241
+        }
+      ],
+      "quote": {
+        "id": "2127828099622695164",
+        "url": "https://x.com/JeffBezos/status/2127828099622695164",
+        "author": {
+          "screen_name": "JeffBezos",
+          "name": "Jeff Bezos",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_200x200.jpg"
+        },
+        "created_at": "2026-12-01T18:12:06.000Z",
+        "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127844855535829304",
+      "is_note_tweet": false,
+      "lang": "es",
+      "metrics": {
+        "replies": 111,
+        "reposts": 51,
+        "likes": 3213,
+        "quotes": 15,
+        "views": 271613
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127831646179123449",
+      "url": "https://x.com/TomasMann1878/status/2127831646179123449",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "TomasMann1878",
+        "name": "Tom Mann",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2116194822998417408/m1Can8e__200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T18:26:12.000Z",
+      "sort_at": "2026-12-01T19:18:40.000Z",
+      "text": "Been loving @kunchenguid's @getinfinitary so far \n\nHe brought the best of firstmate (which I already loved) and made it even better! \n\n👏",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127831646179123449",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 8,
+        "quotes": 0,
+        "views": 1341
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127829658867474819",
+      "url": "https://x.com/VinSpee/status/2127829658867474819",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "VinSpee",
+        "name": "Vince Speelman",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1640393370924138496/9QG9nWZ8_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T18:18:18.000Z",
+      "sort_at": "2026-12-01T19:18:40.000Z",
+      "text": "Guys I am STOKED on @kunchenguid's @getinfinitary – It's a first-class evolution of firstmate and it lets me do so much at once. It's like a set of human affordances over agents. I am so psyched.",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127829658867474819",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 5,
+        "quotes": 0,
+        "views": 1196
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127660416033792197",
+      "url": "https://x.com/kunchenguid/status/2127660416033792197",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-01T07:05:47.000Z",
+      "sort_at": "2026-12-01T07:05:47.000Z",
+      "text": "about 10% of the time, i work with my agent @getinfinitary directly in azeroth as an overlay\n\nok 20% of the time. ok maybe 50%",
+      "media": [
+        {
+          "id": "2127657858678546433",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYb1jLYaYAECkD7.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2559,
+          "height": 1397
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127660416033792197",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 13,
+        "reposts": 1,
+        "likes": 129,
+        "quotes": 0,
+        "views": 10097
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127631449163718896",
+      "url": "https://x.com/nickxfisher/status/2127631449163718896",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "nickxfisher",
+        "name": "Nick Fisher",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2105891162418802688/rLOAxAy3_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-01T05:10:41.000Z",
+      "sort_at": "2026-12-01T07:05:46.000Z",
+      "text": "@kunchenguid Very impressed with @getinfinitary!  It's making me want to declutter my office to match the clean aesthetic.  A pleasure to work with.",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2127631449163718896",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 1270
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
+      "id": "2127624674670756234",
+      "url": "https://x.com/kunchenguid/status/2127624674670756234",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-01T04:43:46.000Z",
+      "sort_at": "2026-12-01T04:43:46.000Z",
+      "text": "antigravity can now be used in almost every normal way within 3p harnesses and orchestrators! \n\nmark my words this is a historic moment and inflection point for google’s AI strategy for consumers \n\nadding support in @getinfinitary immediately",
+      "media": [],
+      "quote": {
+        "id": "2127598572006744189",
+        "url": "https://x.com/_mohansolo/status/2127598572006744189",
+        "author": {
+          "screen_name": "_mohansolo",
+          "name": "Varun Mohan",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg"
+        },
+        "created_at": "2026-12-01T03:00:03.000Z",
+        "text": "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account.\n\nWe want you to build amazing things with AGY and we hope this helps!",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2127624674670756234",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 23,
+        "reposts": 9,
+        "likes": 451,
+        "quotes": 0,
+        "views": 24465
+      },
+      "fetched_at": "2026-12-03T19:37:27.788Z"
+    },
+    {
       "id": "2127582958324433192",
       "url": "https://x.com/nicholasren/status/2127582958324433192",
       "creator": "kunchenguid",
