@@ -2,6 +2,434 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2128956904303136916",
+      "url": "https://x.com/kunchenguid/status/2128956904303136916",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-04T20:57:34.000Z",
+      "sort_at": "2026-12-04T20:57:34.000Z",
+      "text": "neon arrived just on time",
+      "media": [
+        {
+          "id": "2128956539365154816",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYuSsV8a4AAwBDL.png?name=orig",
+          "thumbnail_url": null,
+          "width": 491,
+          "height": 328
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128956904303136916",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 8,
+        "reposts": 1,
+        "likes": 72,
+        "quotes": 0,
+        "views": 5005
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128943226510016803",
+      "url": "https://x.com/leonovco/status/2128943226510016803",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "leonovco",
+        "name": "Nikita Leonov",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1598463871605317632/01GwkGjB_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-04T20:03:13.000Z",
+      "sort_at": "2026-12-04T20:57:33.000Z",
+      "text": "One thing that I like with @getinfinitary is how it manages models & efforts across all my inventory. I never bother to use Haiku even if it saves me time, meanwhile with Infinitary it does it for you. 1/2",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128943226510016803",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1070
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128949132660560000",
+      "url": "https://x.com/kunchenguid/status/2128949132660560000",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-04T20:26:41.000Z",
+      "sort_at": "2026-12-04T20:26:41.000Z",
+      "text": "hello neon",
+      "media": [
+        {
+          "id": "2128948899952152576",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYuLvq6bUAAb4p_.png?name=orig",
+          "thumbnail_url": null,
+          "width": 860,
+          "height": 390
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2128934716216943092",
+      "thread_root_id": "2128934716216943092",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 14,
+        "quotes": 0,
+        "views": 3141
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128840304207737321",
+      "url": "https://x.com/tschuehly/status/2128840304207737321",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "tschuehly",
+        "name": "Thomas Schilling",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2046238232392679424/n7PPhKFF_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-04T13:14:15.000Z",
+      "sort_at": "2026-12-04T20:26:40.000Z",
+      "text": "Now @getinfinitary also request refunds for me for my shitty robot vacuum and deals with the horrible amazon ai chat.\n\nThe future is bright",
+      "media": [
+        {
+          "id": "2128840297421447168",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYso-K9XoAAQiHN.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 4096,
+          "height": 3072
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128840304207737321",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 1025
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128778922120863765",
+      "url": "https://x.com/AskPK123/status/2128778922120863765",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "AskPK123",
+        "name": "Ask Prateek",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2050189872544321536/0jbp_UNR_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-04T09:10:20.000Z",
+      "sort_at": "2026-12-04T20:26:40.000Z",
+      "text": "@getinfinitary feel like Euphoria when ambient music is one. \n@kunchenguid are a beast. Absolutely loving it.",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128778922120863765",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 1165
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128719835236630629",
+      "url": "https://x.com/getinfinitary/status/2128719835236630629",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "getinfinitary",
+        "name": "Infinitary",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-04T05:15:33.000Z",
+      "sort_at": "2026-12-04T20:26:40.000Z",
+      "text": "real footage of first mate in infinitary orchestrating the crew. not sped up\n\nextreme efficiency is required for an agent harness designed for extreme velocity",
+      "media": [
+        {
+          "id": "2128719786830176256",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128719786830176256/vid/avc1/1060x592/FVliu-31SrsDZbjC.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128719786830176256/img/dccHmYBUOBIRzuxa.jpg",
+          "width": 1060,
+          "height": 592,
+          "duration": 25.743
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128719835236630629",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 8,
+        "reposts": 6,
+        "likes": 82,
+        "quotes": 0,
+        "views": 4403
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128934716216943092",
+      "url": "https://x.com/kunchenguid/status/2128934716216943092",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-04T19:29:24.000Z",
+      "sort_at": "2026-12-04T19:29:24.000Z",
+      "text": "i said i'd get a google AI ultra whenever they support 3rd party harnesses\n\npromise delivered",
+      "media": [
+        {
+          "id": "2128933592881594368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYt90roagAASeav.png?name=orig",
+          "thumbnail_url": null,
+          "width": 333,
+          "height": 302
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128934716216943092",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 49,
+        "reposts": 6,
+        "likes": 367,
+        "quotes": 2,
+        "views": 22090
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128646244713284053",
+      "url": "https://x.com/kunchenguid/status/2128646244713284053",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-04T00:23:07.000Z",
+      "sort_at": "2026-12-04T00:23:07.000Z",
+      "text": "been a bit busy since the monday launch :) made 100+ improvements per day on average\n\nsome really big upgrades:\n- natively support multiple claude accounts (fully within anthropic TOS)\n- enabled antigravity sub (also fully TOS compliant)\n- built-in formal verification runbook\n- post-quantum cryptography readiness",
+      "media": [],
+      "quote": {
+        "id": "2128644514701299914",
+        "url": "https://x.com/getinfinitary/status/2128644514701299914",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-04T00:16:15.000Z",
+        "text": "Infinitary 0.8.14 is out: 345 changes shipped since 0.8.13.\n\n– Add more than one Claude account\n– The first mate can run on your Google AI plan through Antigravity\n– Try Formal verification: rules that must always hold get checked across many cases\n\nhttps://docs.getinfinitary.com/whats-new/0-8-14/",
+        "media": [
+          {
+            "id": "2128644509227716608",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYp25zGakAAlR9L.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2128644510821634048",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYp255Cb0AA8pn-.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 967,
+            "height": 484
+          },
+          {
+            "id": "2128644511970791424",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYp259UakAA-iPO.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1064,
+            "height": 532
+          },
+          {
+            "id": "2128644513271017472",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYp26CKacAA30dY.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1064,
+            "height": 532
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2128646244713284053",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 25,
+        "reposts": 9,
+        "likes": 186,
+        "quotes": 1,
+        "views": 10950
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128599926342840340",
+      "url": "https://x.com/ssbrouhard/status/2128599926342840340",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "ssbrouhard",
+        "name": "Stephen Brouhard",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2010747252386447360/IjlE-wY9_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-03T21:19:04.000Z",
+      "sort_at": "2026-12-04T00:23:06.000Z",
+      "text": "PSA: @getinfinitary can be used for more than software development. Be ambitious! \n\nUse it to drive apps on your machine with @trycua 💪\nI tested e2e on Mac and it works fabulously! \n\nPro tip for when the display sleeps or screensaver activates (it looks like the machine is locked but it isn’t):\n\ncua-driver call press_key '{\"target\":{\"kind\":\"desktop\",\"display_id\":\"primary\"},\"key\":\"escape\"}'. \n*Have agent add under \"To end a screen saver\" \n\nCua needs the driver's Accessibility permission to make this work and it won’t bypass passwords. \n\n@kunchenguid cooked..Let’s go! 🚀",
+      "media": [
+        {
+          "id": "2128599922094034945",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYpOWfFW0AEU2ej.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1000,
+          "height": 2048
+        },
+        {
+          "id": "2128599922064658433",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYpOWe-WkAEzVwy.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 996,
+          "height": 2048
+        }
+      ],
+      "quote": {
+        "id": "2127474701236941278",
+        "url": "https://x.com/kunchenguid/status/2127474701236941278",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-11-30T18:47:50.000Z",
+        "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
+        "media": [
+          {
+            "id": "2127465748721438720",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 96
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2128599926342840340",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 19,
+        "quotes": 0,
+        "views": 3013
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
+      "id": "2128596085132419093",
+      "url": "https://x.com/kunchenguid/status/2128596085132419093",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-03T21:03:48.000Z",
+      "sort_at": "2026-12-03T21:03:48.000Z",
+      "text": "the way i count my claude quota now is not \"how many % of weekly quota do i have left\"\n\nit's \"how many of my ultra subs have run out\"",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2128596085132419093",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 16,
+        "reposts": 2,
+        "likes": 99,
+        "quotes": 1,
+        "views": 8451
+      },
+      "fetched_at": "2026-12-05T02:30:29.734Z"
+    },
+    {
       "id": "2128339223564689486",
       "url": "https://x.com/kunchenguid/status/2128339223564689486",
       "creator": "kunchenguid",
