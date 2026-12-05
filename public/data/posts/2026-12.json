@@ -2,6 +2,54 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2129141548675965359",
+      "url": "https://x.com/kunchenguid/status/2129141548675965359",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-05T09:11:17.000Z",
+      "sort_at": "2026-12-05T09:11:17.000Z",
+      "text": "to clarify, their new terms still don't allow calling their LLMs directly with antigravity's oauth tokens\n\nbut they allow calling antigravity cli and via acp from other harnesses or orchestrators for pretty much any normal usage\n\nand with a reasonable integration that's enough flexibility for using their subscription quota quite freely",
+      "media": [],
+      "quote": {
+        "id": "2128934716216943092",
+        "url": "https://x.com/kunchenguid/status/2128934716216943092",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-12-04T19:29:24.000Z",
+        "text": "i said i'd get a google AI ultra whenever they support 3rd party harnesses\n\npromise delivered",
+        "media": [
+          {
+            "id": "2128933592881594368",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYt90roagAASeav.png?name=orig",
+            "thumbnail_url": null,
+            "width": 333,
+            "height": 302
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2129141548675965359",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 7,
+        "reposts": 1,
+        "likes": 39,
+        "quotes": 1,
+        "views": 4339
+      },
+      "fetched_at": "2026-12-05T12:11:27.247Z"
+    },
+    {
       "id": "2128956904303136916",
       "url": "https://x.com/kunchenguid/status/2128956904303136916",
       "creator": "kunchenguid",

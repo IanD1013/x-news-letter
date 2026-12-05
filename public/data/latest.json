@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-05T02:30:30.421Z",
+  "generated_at": "2026-12-05T12:11:28.110Z",
   "posts": [
+    {
+      "id": "2129141548675965359",
+      "url": "https://x.com/kunchenguid/status/2129141548675965359",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-05T09:11:17.000Z",
+      "sort_at": "2026-12-05T09:11:17.000Z",
+      "text": "to clarify, their new terms still don't allow calling their LLMs directly with antigravity's oauth tokens\n\nbut they allow calling antigravity cli and via acp from other harnesses or orchestrators for pretty much any normal usage\n\nand with a reasonable integration that's enough flexibility for using their subscription quota quite freely",
+      "media": [],
+      "quote": {
+        "id": "2128934716216943092",
+        "url": "https://x.com/kunchenguid/status/2128934716216943092",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-12-04T19:29:24.000Z",
+        "text": "i said i'd get a google AI ultra whenever they support 3rd party harnesses\n\npromise delivered",
+        "media": [
+          {
+            "id": "2128933592881594368",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYt90roagAASeav.png?name=orig",
+            "thumbnail_url": null,
+            "width": 333,
+            "height": 302
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2129141548675965359",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 7,
+        "reposts": 1,
+        "likes": 39,
+        "quotes": 1,
+        "views": 4339
+      },
+      "fetched_at": "2026-12-05T12:11:27.247Z"
+    },
     {
       "id": "2128956904303136916",
       "url": "https://x.com/kunchenguid/status/2128956904303136916",
@@ -3710,38 +3758,6 @@
         "likes": 1,
         "quotes": 0,
         "views": 269
-      },
-      "fetched_at": "2026-11-01T19:44:34.660Z"
-    },
-    {
-      "id": "2116868811702087944",
-      "url": "https://x.com/CalvinGrunewald/status/2116868811702087944",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "CalvinGrunewald",
-        "name": "Calvin Grunewald",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2093393722239238144/XJUFuKIl_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-11-01T12:23:48.000Z",
-      "sort_at": "2026-11-01T19:40:35.000Z",
-      "text": "I’ve been dealing with this problem for months. Lots of tuning in queries/etc in my harness to manage it. \n\nOtherwise, I’ve been working on a replacement to GitHub. https://pail.build.  Working on support for CI/CD right now along with self hosting. Marketing page needs a bit of work but it’s all open source and MIT License. \n\nGit/GitHub is just the wrong model for agents. Git is overly complex. GitHub bundles all these code hosting primitives together. Code hosting needs to go the way that harnesses/coding has - lots of little LEGO blocks to assemble what you want.",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2116868811702087944",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 2,
-        "reposts": 1,
-        "likes": 7,
-        "quotes": 0,
-        "views": 1251
       },
       "fetched_at": "2026-11-01T19:44:34.660Z"
     }

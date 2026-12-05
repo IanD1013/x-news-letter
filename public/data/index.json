@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated_at": "2026-12-05T02:30:30.421Z",
+  "generated_at": "2026-12-05T12:11:28.110Z",
   "creators": [
     {
       "screen_name": "kunchenguid",
@@ -12,7 +12,7 @@
   "months": [
     {
       "month": "2026-12",
-      "count": 26
+      "count": 27
     },
     {
       "month": "2026-11",
@@ -47,6 +47,6 @@
       "count": 12
     }
   ],
-  "total": 766,
-  "newest_id": "2128956904303136916"
+  "total": 767,
+  "newest_id": "2129141548675965359"
 }
