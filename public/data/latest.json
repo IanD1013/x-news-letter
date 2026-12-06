@@ -1,6 +1,145 @@
 {
-  "generated_at": "2026-12-05T12:11:28.110Z",
+  "generated_at": "2026-12-06T02:24:51.081Z",
   "posts": [
+    {
+      "id": "2129343203572883878",
+      "url": "https://x.com/kunchenguid/status/2129343203572883878",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-05T22:32:35.000Z",
+      "sort_at": "2026-12-05T22:32:35.000Z",
+      "text": "my \"infinitary wrapped\" since i started it in Oct\n\npeople asked what's different between infinitary and firstmate - efficiency is a very big one\n\n178 agents all ran at the same time on a single mac mini. this was doable because:\n\n1) a running crewmate does not equal to a running process in infinitary\n\nmost of the time, an active crewmate takes near-zero CPU and RAM by itself, unlike when you have to spawn a real agent CLI in terminal multiplexers and other orchestrators\n\n2) infinitary lines up shell commands from agents in a queue \n\ninfinitary manages scheduling of commands from agents based on system resources so the commands never overloads and starve each other\n\nin general, infinitary goes pretty deep in managing your bare metal machines and networking so you get the most out of them\n\nanother number to share:\n\n- in OG firstmate, the first mate itself cost about 20-30% of my token usage. i optimized and optimized, but there's a limit for how much i can do because ultimately a lot of the execution depends on each agent harness\n\n- by being a cohesive harness system by itself, infinitary's first mate orchestration used only 3% of my overall token cost. that's an order of magnitude more efficient while commanding a much larger crew",
+      "media": [
+        {
+          "id": "2129338924447518720",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYzueFYbUAAktDA.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129343203572883878",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 17,
+        "reposts": 2,
+        "likes": 86,
+        "quotes": 2,
+        "views": 4670
+      },
+      "fetched_at": "2026-12-06T02:24:50.037Z"
+    },
+    {
+      "id": "2129326373227417648",
+      "url": "https://x.com/getinfinitary/status/2129326373227417648",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "getinfinitary",
+        "name": "Infinitary",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-05T21:25:43.000Z",
+      "sort_at": "2026-12-05T22:32:34.000Z",
+      "text": "Infinitary 0.8.15 is out: 159 changes shipped since 0.8.14.\n\n– Wrapped draws a picture of your crew's work to post\n– See every waiting card as a list\n– Choose which projects each account works on\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-15/",
+      "media": [
+        {
+          "id": "2129326366663352320",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYzjDH_XoAAK0I3.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "id": "2129326368743620608",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYzjDPvWAAAttgP.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1065,
+          "height": 599
+        },
+        {
+          "id": "2129326370413019136",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYzjDV9XAAA2rc8.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 824,
+          "height": 412
+        },
+        {
+          "id": "2129326371696508928",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYzjDavXgAAOAmJ.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1062,
+          "height": 531
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129326373227417648",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 2,
+        "likes": 24,
+        "quotes": 0,
+        "views": 1577
+      },
+      "fetched_at": "2026-12-06T02:24:50.037Z"
+    },
+    {
+      "id": "2129287333707129254",
+      "url": "https://x.com/kunchenguid/status/2129287333707129254",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-05T18:50:35.000Z",
+      "sort_at": "2026-12-05T18:50:35.000Z",
+      "text": "i have never in my life worked on a product that had NPS > 70, and @getinfinitary got 94 from its closed alpha\n\nthis meant almost every single user answered \"10/10 would recommend\". i know n=17 is not a large sample but as a product builder nothing makes me more proud\n\nthat's how i knew it's ready to exit alpha and share with the broader community",
+      "media": [
+        {
+          "id": "2129285790077460480",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYy-JQbaoAAIkr6.png?name=orig",
+          "thumbnail_url": null,
+          "width": 466,
+          "height": 250
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129287333707129254",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 16,
+        "reposts": 2,
+        "likes": 128,
+        "quotes": 0,
+        "views": 5886
+      },
+      "fetched_at": "2026-12-06T02:24:50.037Z"
+    },
     {
       "id": "2129141548675965359",
       "url": "https://x.com/kunchenguid/status/2129141548675965359",
@@ -3654,112 +3793,6 @@
         "views": 2021
       },
       "fetched_at": "2026-11-03T06:56:05.761Z"
-    },
-    {
-      "id": "2117302474004648289",
-      "url": "https://x.com/kunchenguid/status/2117302474004648289",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-02T17:07:02.000Z",
-      "sort_at": "2026-11-02T17:07:02.000Z",
-      "text": "if you came from a repost that said i’m trying to find a different way to force kids to use AI, you’re completely misled by that person’s misinterpretation",
-      "media": [],
-      "quote": {
-        "id": "2117300941615706545",
-        "url": "https://x.com/kunchenguid/status/2117300941615706545",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-11-02T17:00:56.000Z",
-        "text": "finally found where all the hater replies came from\n\nyou completely misinterpreted the point, and made many others miss it too\n\nmy post never said we need to find a different way to make kids use ai. it’s pointing out that the way AI is designed today is inherently not fun for many people, and we can’t let this be the end state",
-        "media": []
-      },
-      "reply_to_id": "2116599592703918305",
-      "thread_root_id": "2116599592703918305",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "quotes": 0,
-        "views": 74
-      },
-      "fetched_at": "2026-11-02T17:10:15.813Z"
-    },
-    {
-      "id": "2117112521161326914",
-      "url": "https://x.com/kunchenguid/status/2117112521161326914",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-02T04:32:13.000Z",
-      "sort_at": "2026-11-02T04:32:13.000Z",
-      "text": "i just read through this article of deepseek’s super-agent\n\nit’s a good write-up describing how firstmate works 😄\n\nonly half joking - it’s indeed the same architecture and folks using firstmate have been enjoying SOTA for months",
-      "media": [],
-      "quote": {
-        "id": "2116857257245987236",
-        "url": "https://x.com/DeepSeekHarness/status/2116857257245987236",
-        "author": {
-          "screen_name": "DeepSeekHarness",
-          "name": "DeepSeek Harness",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2105141374123495424/_om7PZyR_200x200.jpg"
-        },
-        "created_at": "2026-11-01T11:37:54.000Z",
-        "text": "https://x.com/i/article/2116829218935857152",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2117112521161326914",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 19,
-        "reposts": 5,
-        "likes": 94,
-        "quotes": 2,
-        "views": 6519
-      },
-      "fetched_at": "2026-11-02T06:19:43.876Z"
-    },
-    {
-      "id": "2116978736071651460",
-      "url": "https://x.com/kunchenguid/status/2116978736071651460",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-01T19:40:36.000Z",
-      "sort_at": "2026-11-01T19:40:36.000Z",
-      "text": "been testing the new multiplexer Rex for a while, and my feelings are very mixed\n\ntl;dr i think i'll stick with herdr for now\n\nwhile it's a beautifully designed app, i couldn't quite find any real reason yet to prefer Rex other than it being beautiful\n\nbiggest sticking point is that it's a middle ground between GUI and TUI. with a full on GUI like t3code we get rich visuals and interactions. with a full on TUI like tmux and herdr we get pure keyboard interaction and can run it from any ssh client consistently\n\nwith Rex i get neither of that. and i have to use Rex everywhere or otherwise i'm locked out of my own work. if i'm going to abandon some of the benefits of full TUI over simple ssh, i'd probably just go full GUI at that point, instead of locking my terminal sessions behind another GUI app\n\nthis also makes me question the new herdr app, because it seems to be heading in the same direction as Rex. they will both end up competing with other GUI apps without the strength of being a real terminal program\n\ni hope herdr TUI stays because that's still my favorite. perhaps turn it into a client for herdr-core so people can choose to access the same sessions from either a GUI or a TUI?",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2116978736071651460",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "quotes": 0,
-        "views": 269
-      },
-      "fetched_at": "2026-11-01T19:44:34.660Z"
     }
   ]
 }
