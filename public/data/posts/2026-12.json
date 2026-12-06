@@ -2,6 +2,144 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2129672063032131920",
+      "url": "https://x.com/kunchenguid/status/2129672063032131920",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-06T20:19:21.000Z",
+      "sort_at": "2026-12-06T20:19:21.000Z",
+      "text": "\"there's no asian hate\" - said a non-asian\n\nthe united states is a great country, but i remember vividly being yelled at \"go back to where you come from\" by random strangers who definitely aren't black\n\nand when covid began there was a riot not far from our place that threat to burn down houses owned by chinese families\n\n\"asians are safe everywhere\" is unfortunately not quite here yet",
+      "media": [],
+      "quote": {
+        "id": "2129628317036978370",
+        "url": "https://x.com/MattWalshBlog/status/2129628317036978370",
+        "author": {
+          "screen_name": "MattWalshBlog",
+          "name": "Matt Walsh",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2014488225310515201/MViNdHE3_200x200.jpg"
+        },
+        "created_at": "2026-12-06T17:25:32.000Z",
+        "text": "There is no epidemic of “Asian hate.” Asians are safe everywhere they go in this country unless they’re in a predominately black area, which is the same place where no one is safe. The problem isn’t “Asian hate.” It’s rampant black criminality. We have to be honest about this.",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2129672063032131920",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 27,
+        "quotes": 0,
+        "views": 1284
+      },
+      "fetched_at": "2026-12-06T20:40:13.656Z"
+    },
+    {
+      "id": "2129521467629113735",
+      "url": "https://x.com/kunchenguid/status/2129521467629113735",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-06T10:20:57.000Z",
+      "sort_at": "2026-12-06T10:20:57.000Z",
+      "text": "more and more people gave @getinfinitary a try over the weekend and started reporting success!\n\n\"major leap\" is something only people who took the leap could understand",
+      "media": [],
+      "quote": {
+        "id": "2129516362334900623",
+        "url": "https://x.com/caveman_cal/status/2129516362334900623",
+        "author": {
+          "screen_name": "caveman_cal",
+          "name": "Calvin Cheng",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1810935535566999552/vsdjfTav_200x200.jpg"
+        },
+        "created_at": "2026-12-06T10:00:39.000Z",
+        "text": "@kunchenguid @getinfinitary 10/10 would recommend\n\nmajor leap in productivity these past couple of days, you’re the man Kun 👊🏼",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2129521467629113735",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 4,
+        "reposts": 2,
+        "likes": 63,
+        "quotes": 2,
+        "views": 4468
+      },
+      "fetched_at": "2026-12-06T20:40:13.656Z"
+    },
+    {
+      "id": "2129474977686573494",
+      "url": "https://x.com/hedgehog440/status/2129474977686573494",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "hedgehog440",
+        "name": "Beka Rocks",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1846240642613035008/MgDqXunc_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-06T07:16:13.000Z",
+      "sort_at": "2026-12-06T10:20:56.000Z",
+      "text": "Once you try @getinfinitary it is hard to work otherwise. So many headaches are gone",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129474977686573494",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 8,
+        "quotes": 0,
+        "views": 1379
+      },
+      "fetched_at": "2026-12-06T20:40:13.656Z"
+    },
+    {
+      "id": "2129418116082102779",
+      "url": "https://x.com/kunchenguid/status/2129418116082102779",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-06T03:30:16.000Z",
+      "sort_at": "2026-12-06T03:30:16.000Z",
+      "text": "the first generation of agent harnesses were designed to empower the agent\n\nthe next generation will be a lot more about empowering the human",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129418116082102779",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 22,
+        "reposts": 6,
+        "likes": 149,
+        "quotes": 3,
+        "views": 6828
+      },
+      "fetched_at": "2026-12-06T20:40:13.656Z"
+    },
+    {
       "id": "2129343203572883878",
       "url": "https://x.com/kunchenguid/status/2129343203572883878",
       "creator": "kunchenguid",
