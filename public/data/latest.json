@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-12-06T20:40:14.823Z",
+  "generated_at": "2026-12-07T02:39:05.417Z",
   "posts": [
+    {
+      "id": "2129738905348096015",
+      "url": "https://x.com/darrentmorgan/status/2129738905348096015",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "darrentmorgan",
+        "name": "Darren Morgan",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1952219596410458112/HFZvd-JH_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-07T00:44:58.000Z",
+      "sort_at": "2026-12-07T02:39:04.762Z",
+      "text": "the last 24 hours, killing it @getinfinitary @kunchenguid",
+      "media": [
+        {
+          "id": "2129738898742132736",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY5aPpvbQAAP6yi.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 960,
+          "height": 1200
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129738905348096015",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 1,
+        "quotes": 0,
+        "views": 611
+      },
+      "fetched_at": "2026-12-07T02:39:04.762Z"
+    },
     {
       "id": "2129672063032131920",
       "url": "https://x.com/kunchenguid/status/2129672063032131920",
@@ -3717,54 +3758,6 @@
         "views": 7301
       },
       "fetched_at": "2026-11-04T01:27:10.953Z"
-    },
-    {
-      "id": "2117495844010447138",
-      "url": "https://x.com/kunchenguid/status/2117495844010447138",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-03T05:55:25.000Z",
-      "sort_at": "2026-11-03T05:55:25.000Z",
-      "text": "i’ve been trying to get rid of adversarial reviews for quite a while now, but unfortunately every time i stopped it, i would find myself simply delaying the discovery of real problems, and the later i find them the more they cost\n\nas a data point, i had measured how many real problems my adversarial reviewers actually caught, and it’s a lot.. \n\nthat said, a good adversarial review setup is necessary for the ROI to be justifiable. i think a few things are very important:\n\n1. original user intent must be explicitly collected (usually can be found in session transcripts where user inputs are) and passed to the reviewers \n\n2. there needs to be a human in the loop for ambiguous decisions. any scope change / expansion needs to escalated to the human user for decision\n\n3. reviewers need to treat complexity like a disease and actively point out simplification opportunities \n\n4. reviewers need to challenge the lack of empirical evidence and hold the implementer accountable to prove their change",
-      "media": [],
-      "quote": {
-        "id": "2053598737126347218",
-        "url": "https://x.com/kunchenguid/status/2053598737126347218",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-05-10T22:11:07.000Z",
-        "text": "sharing some real data from me using agents on real projects. all my code changes are done with either opus 4.7 or gpt 5.5\n\na whopping 68% of the changes made by agents had a mistake in it, and got saved by no-mistakes\n\nbiggest source of gaps was a change made without updating related documentation, followed by problems caught via code review\n\ni now can't imagine how i could have kept my codebases in order if i didn't have no-mistakes - they would absolutely have turned into a sloppy mess even with the best models we have today",
-        "media": [
-          {
-            "id": "2053596281575227392",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HH_W8AtawAANHCY.png?name=orig",
-            "thumbnail_url": null,
-            "width": 559,
-            "height": 544
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2117495844010447138",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 6,
-        "reposts": 1,
-        "likes": 41,
-        "quotes": 0,
-        "views": 2243
-      },
-      "fetched_at": "2026-11-03T06:56:05.761Z"
     }
   ]
 }
