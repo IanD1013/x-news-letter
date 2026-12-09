@@ -2,6 +2,490 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2130448954802524356",
+      "url": "https://x.com/kunchenguid/status/2130448954802524356",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-08T23:46:27.000Z",
+      "sort_at": "2026-12-08T23:46:27.000Z",
+      "text": "seen so many of these \"we vibe coded a SaaS replacement\" stories. they only talk about how these stories began, not how they end. because the end is ugly\n\nhere are the things in common -\n\n1. people do it because it's a fun way to learn to use AI, make some \"impact\", and maybe get a promotion\n\nonce the novelty is gone, promotion is given, and the boring maintenance is all there is, they kill the thing and go back to SaaS. happened to so many teams already\n\n2. some of these vibe coded solutions actually break their company's compliance silently and they don't know it yet\n\n\"where are your customers' data stored?\"\n\"oh.. umm.. i don't know let me ask my agent\"\n\n3. they think their needs are unique, and their solution is bespoke\n\nat first that's true. then one feature request after another, it became more and more like a temu version of an existing SaaS product\n\npeople should understand that this is the same as doing an extended hackathon\n\ndon't do this to actually replace a SaaS and save money - it's very likely that your engineers + tokens will cost a lot more than the SaaS\n\ndo it to give your team some fun space to learn. free them up from the maintenance hell as soon as the fun ends, then have them go back to work on what your customers actually need",
+      "media": [],
+      "quote": {
+        "id": "2129779173442941357",
+        "url": "https://x.com/valigo/status/2129779173442941357",
+        "author": {
+          "screen_name": "valigo",
+          "name": "Valentin Ignatev",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1875660540170653696/NlbgVDE8_200x200.jpg"
+        },
+        "created_at": "2026-12-07T03:24:58.000Z",
+        "text": "Talked to someone IRL who works in a company that vibecoded their own Slack replacement because they didn't want to pay for it.\n\nThis is first time where I actually hear this first-hand from someone that I know who's not just lying for clicks. \n\nAnd they say it's much better than Slack for them - much faster, and if they encounter a bug, or want some feature they prompt it right in the app, and it gets into implementation queue that one responsible guy approves. Company is somewhere between 100 and 200 people.\n\nCrazy times!",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130448954802524356",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 47,
+        "reposts": 10,
+        "likes": 226,
+        "quotes": 1,
+        "views": 18025
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130149576908886433",
+      "url": "https://x.com/AbsurdistBanana/status/2130149576908886433",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "AbsurdistBanana",
+        "name": "Vibherpunk",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2036598916754665472/mYllx_nG_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-08T03:56:50.000Z",
+      "sort_at": "2026-12-08T23:46:26.000Z",
+      "text": "I second this. Building with @getinfinitary is like taking a road trip in a FSD Tesla.",
+      "media": [],
+      "quote": {
+        "id": "2130051273294815581",
+        "url": "https://x.com/tschuehly/status/2130051273294815581",
+        "author": {
+          "screen_name": "tschuehly",
+          "name": "Thomas Schilling",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2046238232392679424/n7PPhKFF_200x200.jpg"
+        },
+        "created_at": "2026-12-07T21:26:12.000Z",
+        "text": "The best harness I've ever used @getinfinitary now has web wrapper for on the go shipping.\n\nSince I've started using Infinitary my cognitive load went down and my productivity multiplied.\n\nI cannot recommend Infinitary enough. It is on a whole new level. https://github.com/tschuehly/infinitary-web",
+        "media": [
+          {
+            "id": "2130051269611884546",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92WB6WEAISK8g.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1080,
+            "height": 2340
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130149576908886433",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 922
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130221564482535474",
+      "url": "https://x.com/kunchenguid/status/2130221564482535474",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-08T08:42:53.000Z",
+      "sort_at": "2026-12-08T08:42:53.000Z",
+      "text": "software factory crash course\n\nagent harness = LLM calls + prompts + tools that allow the agent to do stuff\n\n\"claude -p\" is a good pure agent harness. pi runtime is another good example. at this point, most people should just grab an existing harness\n\ncloud sandboxes are becoming part of the agent harnesses too, as they primarily serves the agents\n\nhuman harness = UI that makes it easy for humans to interact with agents\n\nunlike agent harnesses which are built to empower agents, human harnesses primarily serves the human's needs\n\nmost ADEs are tackling the human harness problem. i think there's a lot more to innovate here\n\nrepo harness = rules that keep your codebase good even when the humans and agents are bad\n\ngood lint rules, good test suites, good CI workflow architecture - these have tremendous value and LLMs aren't inherently good at these because post-training does not reward long term maintenance right now\n\ni'd say most people aren't investing enough in their repo harnesses yet\n\nsoftware factory = a random permutation of the above someone put together that may work well for a specific team and for a point in time\n\nbut as LLMs, humans and repos all evolve, the specific permutation inevitably falls apart and requires constant maintenance to keep up\n\nso what you need is not the factory, but people who can continuously figure out what the right factory should be for your team. this is why almost every \"software factory\" businesses became an FDE business\n\ncrash course done. thank you",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130221564482535474",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 80,
+        "reposts": 39,
+        "likes": 540,
+        "quotes": 10,
+        "views": 26863
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130133767440470174",
+      "url": "https://x.com/kunchenguid/status/2130133767440470174",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-08T02:54:00.000Z",
+      "sort_at": "2026-12-08T02:54:00.000Z",
+      "text": "i spent almost 30 years working in the terminal\n\nas a result.. infinitary is a rare GUI harness you can operate entirely with hands on keyboard",
+      "media": [],
+      "quote": {
+        "id": "2130132290068152753",
+        "url": "https://x.com/getinfinitary/status/2130132290068152753",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-08T02:48:08.000Z",
+        "text": "POV you are a GUI app but your maker is a vim lover",
+        "media": [
+          {
+            "id": "2130132255712698368",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2130132255712698368/vid/avc1/1080x1350/ZZqlZ8k2eUS8-l7p.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130132255712698368/img/A66OjNDw54Srepre.jpg",
+            "width": 1080,
+            "height": 1350,
+            "duration": 25.433
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130133767440470174",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 11,
+        "reposts": 3,
+        "likes": 143,
+        "quotes": 2,
+        "views": 9309
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130108562643013638",
+      "url": "https://x.com/kunchenguid/status/2130108562643013638",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-08T01:13:51.000Z",
+      "sort_at": "2026-12-08T01:13:51.000Z",
+      "text": "going to disagree and add some nuance here\n\ni’d say don’t even think about # of PRs. think in terms of value add\n\nyou can ship some really big ones or a thousand small ones - they are all useful and you optimize for what your customers need the most\n\nsince sharing @getinfinitary i’ve been shipping 100+ improvements daily. if i limit to 10, the product would have no way of evolving at the current pace\n\nbut it’s not like i can really design 100+ major features every day. i can do probably 10 big ones, but i can also fix a ton of small paper cuts at the same time\n\nstop thinking about PRs is the first step of liberating yourself from the rat race and starting to build something of enduring value",
+      "media": [],
+      "quote": {
+        "id": "2130095814890676482",
+        "url": "https://x.com/zeeg/status/2130095814890676482",
+        "author": {
+          "screen_name": "zeeg",
+          "name": "David Cramer",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1911613315765133312/HVkULegC_200x200.jpg"
+        },
+        "created_at": "2026-12-08T00:23:12.000Z",
+        "text": "ship ten PRs a day\n\nnot one, not 100, not 1000\n\nten may feel arbitrary, but if you're doing something of substance, its going to take you time\n\nyou may find some days you're only shipping five, and other days you manage to slip in 20 small bug fixes\n\nbut for most days, ten is a good target, even if you're being ambitious",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130108562643013638",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 13,
+        "reposts": 3,
+        "likes": 92,
+        "quotes": 2,
+        "views": 9652
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130080025915555844",
+      "url": "https://x.com/haytchde/status/2130080025915555844",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "haytchde",
+        "name": "Harrison Dempsey",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1763507470612443136/UXN4_Pas_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-07T23:20:27.000Z",
+      "sort_at": "2026-12-08T01:13:50.000Z",
+      "text": "I made a WoW: Forever addon as a gift to my partner, and now I'm sharing it for others too.\n\nIt fleshes out the pet system for explorer/collector players nicely, and, IMO, is cute af. Having a blast.",
+      "media": [
+        {
+          "id": "2130062103100919808",
+          "type": "gif",
+          "url": "https://video.twimg.com/tweet_video/HY-AMnzaEAA4kQt.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/HY-AMnzaEAA4kQt.jpg",
+          "width": 1000,
+          "height": 650
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130080025915555844",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 5,
+        "reposts": 4,
+        "likes": 58,
+        "quotes": 0,
+        "views": 7241
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130051273294815581",
+      "url": "https://x.com/tschuehly/status/2130051273294815581",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "tschuehly",
+        "name": "Thomas Schilling",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2046238232392679424/n7PPhKFF_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-07T21:26:12.000Z",
+      "sort_at": "2026-12-08T01:13:50.000Z",
+      "text": "The best harness I've ever used @getinfinitary now has web wrapper for on the go shipping.\n\nSince I've started using Infinitary my cognitive load went down and my productivity multiplied.\n\nI cannot recommend Infinitary enough. It is on a whole new level. https://github.com/tschuehly/infinitary-web",
+      "media": [
+        {
+          "id": "2130051269611884546",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY92WB6WEAISK8g.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 2340
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130051273294815581",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 4,
+        "reposts": 4,
+        "likes": 30,
+        "quotes": 1,
+        "views": 3370
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130057270394511530",
+      "url": "https://x.com/kunchenguid/status/2130057270394511530",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-07T21:50:02.000Z",
+      "sort_at": "2026-12-07T21:50:02.000Z",
+      "text": "the first community-built custom panel for infinitary - looks pretty cool!",
+      "media": [
+        {
+          "id": "2130057227277058048",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY97wz8aQAARSwZ.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1024,
+          "height": 1572
+        }
+      ],
+      "quote": {
+        "id": "2130056820526084269",
+        "url": "https://x.com/albertc71/status/2130056820526084269",
+        "author": {
+          "screen_name": "albertc71",
+          "name": "Albert Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2129258668524761089/u8vQSA4L_200x200.jpg"
+        },
+        "created_at": "2026-12-07T21:48:15.000Z",
+        "text": "Thanks. I just came to know from @getinfinitary's source code that the panels can be shared and installed from github repos, so I made it available here https://github.com/albertc71/daydream-panel",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130057270394511530",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 25,
+        "quotes": 0,
+        "views": 3352
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130034380563222746",
+      "url": "https://x.com/albertc71/status/2130034380563222746",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "albertc71",
+        "name": "Albert Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2129258668524761089/u8vQSA4L_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-07T20:19:05.000Z",
+      "sort_at": "2026-12-07T21:50:01.000Z",
+      "text": "@getinfinitary Never in my life that I have started working on so many tasks at once. This can only be achieved effortlessly with @getinfinitary.\n\nThanks, Kun!",
+      "media": [
+        {
+          "id": "2130034039172071424",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9mrFhXgAA-tCB.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2549,
+          "height": 1436
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130034380563222746",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 4,
+        "reposts": 2,
+        "likes": 23,
+        "quotes": 1,
+        "views": 2632
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130027097741795345",
+      "url": "https://x.com/kunchenguid/status/2130027097741795345",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-07T19:50:08.000Z",
+      "sort_at": "2026-12-07T19:50:08.000Z",
+      "text": "you need an automation that detects github outage and tells your agents to calm the f down\n\nor else they panic and spend a lot of your tokens trying to figure out what they did wrong",
+      "media": [
+        {
+          "id": "2130026365999267840",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9fscuaQAARCuF.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1029,
+          "height": 492
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130027097741795345",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 35,
+        "reposts": 4,
+        "likes": 190,
+        "quotes": 2,
+        "views": 11331
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2130008015382196644",
+      "url": "https://x.com/leodiegodev/status/2130008015382196644",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "leodiegodev",
+        "name": "Leonardo",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1917211222438555648/qBBIz7k7_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-07T18:34:19.000Z",
+      "sort_at": "2026-12-07T19:50:07.000Z",
+      "text": "satisfatório!\n\ncc @getinfinitary @kunchenguid",
+      "media": [
+        {
+          "id": "2130008002845388800",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9O_kpWsAA3h8S.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3569,
+          "height": 2249
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130008015382196644",
+      "is_note_tweet": false,
+      "lang": "pt",
+      "metrics": {
+        "replies": 5,
+        "reposts": 2,
+        "likes": 12,
+        "quotes": 0,
+        "views": 1889
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
+      "id": "2129807462459208023",
+      "url": "https://x.com/kunchenguid/status/2129807462459208023",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-07T05:17:23.000Z",
+      "sort_at": "2026-12-07T05:17:23.000Z",
+      "text": "AI is reasonably well aligned with humans\n\nit’s humans that aren’t aligned with each other",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2129807462459208023",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 26,
+        "reposts": 10,
+        "likes": 206,
+        "quotes": 4,
+        "views": 9428
+      },
+      "fetched_at": "2026-12-09T15:01:02.771Z"
+    },
+    {
       "id": "2129738905348096015",
       "url": "https://x.com/darrentmorgan/status/2129738905348096015",
       "creator": "kunchenguid",
