@@ -1,6 +1,539 @@
 {
-  "generated_at": "2026-12-09T15:01:03.724Z",
+  "generated_at": "2026-12-12T22:24:29.341Z",
   "posts": [
+    {
+      "id": "2131717992895611391",
+      "url": "https://x.com/hrguid/status/2131717992895611391",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "hrguid",
+        "name": "Harsha",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2114699776952532992/ezLD1iN1_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-12T11:49:09.000Z",
+      "sort_at": "2026-12-12T22:24:28.901Z",
+      "text": "887 crew hours and 1,037 tasks shipped in a week, pretty sure @kunchenguid’s @getinfinitary  just broke the laws of physics and my entire Q1 roadmap",
+      "media": [
+        {
+          "id": "2131717297756844032",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131717992895611391",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 15,
+        "quotes": 0,
+        "views": 1588
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131472777723232586",
+      "url": "https://x.com/kunchenguid/status/2131472777723232586",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-11T19:34:45.000Z",
+      "sort_at": "2026-12-11T19:34:45.000Z",
+      "text": "is this the big comeback, like what opus 5.5 is to opus 5? \n\ni will find out soon enough!",
+      "media": [],
+      "quote": {
+        "id": "2131467464085262744",
+        "url": "https://x.com/thsottiaux/status/2131467464085262744",
+        "author": {
+          "screen_name": "thsottiaux",
+          "name": "Tibo",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg"
+        },
+        "created_at": "2026-12-11T19:13:38.000Z",
+        "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2131472777723232586",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 15,
+        "reposts": 0,
+        "likes": 185,
+        "quotes": 0,
+        "views": 13320
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131378150408085852",
+      "url": "https://x.com/buomeng/status/2131378150408085852",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "buomeng",
+        "name": "三白",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2014890844109864963/D3YQubDT_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-11T13:18:44.000Z",
+      "sort_at": "2026-12-11T19:34:44.000Z",
+      "text": "说实话，我从来没想到能有一个 ADE 能解决 GPT 系列模型不说人话、啰嗦的问题，在用了一周 Infinitary @getinfinitary 之后，我觉得他们做到了，模型用堆叠卡片的形式来跟人交互这个想法简直是太棒了👍，导致我现在有点不想打开 Codex，除非是有一个专门的问题要开一个会话单独讨\n\nwell done and thanks for the work @kunchenguid",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131378150408085852",
+      "is_note_tweet": true,
+      "lang": "zh",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 10,
+        "quotes": 0,
+        "views": 2121
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131272719715205578",
+      "url": "https://x.com/kunchenguid/status/2131272719715205578",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-11T06:19:48.000Z",
+      "sort_at": "2026-12-11T06:19:48.000Z",
+      "text": "PSA for folks using @getinfinitary \n\nif you also use grok bot, it can now communicate with infinitary through this bot template https://x.ai/bot/8wl1grXwqtuQ_cP9uCgtt \n\nthe bot uses infinitary-axi to control infinitary and can do almost anything you can do in the app!",
+      "media": [
+        {
+          "id": "2131272017815195648",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZPMm7Wa0AA7c8J.png?name=orig",
+          "thumbnail_url": null,
+          "width": 579,
+          "height": 235
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131272719715205578",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 4,
+        "likes": 82,
+        "quotes": 1,
+        "views": 7377
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131268153464271016",
+      "url": "https://x.com/alperortac/status/2131268153464271016",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "alperortac",
+        "name": "Alper Ortac",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1568620530281992197/q4uX7XTK_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-11T06:01:39.000Z",
+      "sort_at": "2026-12-11T06:19:47.000Z",
+      "text": "Eagerly wanted to try @getinfinitary by @kunchenguid and compare it to my existing workflow.\n\nReleased an AUR package for my Arch Linux friends out there for easier setup:\n\n> yay infinitary-bin\n\nHave fun!\n\nWill post about my experience with it soon.",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131268153464271016",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 7,
+        "quotes": 0,
+        "views": 1551
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131232964776259591",
+      "url": "https://x.com/Stephen_DFI/status/2131232964776259591",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "Stephen_DFI",
+        "name": "Stephen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2087877330752471040/MziW6ct0_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-11T03:41:49.000Z",
+      "sort_at": "2026-12-11T06:19:47.000Z",
+      "text": "Infinitary by @kunchenguid is literally the greatest thing ever for anyone working with agents. It removes basically all overhead and delivers the most ergonomic experience I've ever had working with a computer in any capacity. Bravo",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131232964776259591",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 5,
+        "reposts": 5,
+        "likes": 45,
+        "quotes": 0,
+        "views": 3104
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2131135544642228392",
+      "url": "https://x.com/yelenyelen/status/2131135544642228392",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "yelenyelen",
+        "name": "Yelen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2090735624042971136/shjBBTnW_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-10T21:14:43.000Z",
+      "sort_at": "2026-12-11T06:19:47.000Z",
+      "text": "I made this custom panel for @getinfinitary. It helps me focus on my tasks while still getting some work/life balance combined with my favorite 4-7-8 breathing technique to calm down as well as some motivational quotes :)\n\n@kunchenguid you really cooked with infinitary my goat!!",
+      "media": [
+        {
+          "id": "2131133987120652288",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZNPEe8WoAAhPTI.png?name=orig",
+          "thumbnail_url": null,
+          "width": 566,
+          "height": 660
+        },
+        {
+          "id": "2131134351651811328",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZNPZs7WsAACu3m.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 616,
+          "height": 902
+        },
+        {
+          "id": "2131135045469351936",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZNQCFmWMAABspI.png?name=orig",
+          "thumbnail_url": null,
+          "width": 614,
+          "height": 536
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2131135544642228392",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 7,
+        "quotes": 0,
+        "views": 1801
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130972203910894078",
+      "url": "https://x.com/__alexlazar__/status/2130972203910894078",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "__alexlazar__",
+        "name": "Alex Lazar",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1958261905476214784/QZ-VzUf8_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-10T10:25:39.000Z",
+      "sort_at": "2026-12-11T06:19:47.000Z",
+      "text": "I love @getinfinitary. I can even use it to schedule my invoices and expensing.\n\nAnd yes I know that I could have done this with the normal Claude desktop app before too. The problem is that I would often run out of quota, so it wouldn't work unless I signed out and into another account and then you have to figure out a way to transfer the scheduled tasks and so on and so forth.\n\nWith Infinitary it just works, which is absolutely beautiful",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130972203910894078",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 9,
+        "quotes": 0,
+        "views": 1818
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130805269328449656",
+      "url": "https://x.com/kunchenguid/status/2130805269328449656",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-09T23:22:19.000Z",
+      "sort_at": "2026-12-09T23:22:19.000Z",
+      "text": "update: @rodydavis helped me get it restored - ty! \n\nwe're digging more into my acp usage to figure out what's compliant vs not",
+      "media": [
+        {
+          "id": "2130803321615323136",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZIiVN8akAArHTn.png?name=orig",
+          "thumbnail_url": null,
+          "width": 573,
+          "height": 249
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2130788395710562415",
+      "thread_root_id": "2130788395710562415",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 84,
+        "reposts": 11,
+        "likes": 453,
+        "quotes": 14,
+        "views": 53152
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130750667111444581",
+      "url": "https://x.com/gtOSnz/status/2130750667111444581",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "gtOSnz",
+        "name": "Gareth Tipene",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2096793369150435328/3OHwGEFF_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-09T19:45:21.000Z",
+      "sort_at": "2026-12-09T23:22:18.000Z",
+      "text": "I’ve been using Infinitary to run my project crews for two full days so far and it’s been great. \n\nI talk to Zex (my ChatGPT Dot), and it hands work to First Mate. \n\nWe built a relay that shows what Zex sent and First Mate’s matched replies in an Infinitary pane. I can follow the handoff without copying messages between apps.",
+      "media": [
+        {
+          "id": "2130750660408967168",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1077,
+          "height": 589
+        },
+        {
+          "id": "2130750660400513024",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2130750667111444581",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 1983
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130788395710562415",
+      "url": "https://x.com/kunchenguid/status/2130788395710562415",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-09T22:15:16.000Z",
+      "sort_at": "2026-12-09T22:15:16.000Z",
+      "text": "google just suspended my AI ultra subscription just as I started to praise their recent change allowing more flexible integration of antigravity in 3rd party apps\n\ni've only used a single account, no pooling, no proxy, no inspecting oauth token, no calling backend APIs. every request is strictly done through agy acp - literally nothing else. everything is strictly following the updated terms\n\nuntil google can sort out their mess with what their policy actually is, i strongly recommend everyone to avoid subscribing to any of google's AI plans, because this is unusable",
+      "media": [
+        {
+          "id": "2130786261589999616",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZIS0MZawAAM4TT.png?name=orig",
+          "thumbnail_url": null,
+          "width": 751,
+          "height": 311
+        }
+      ],
+      "quote": {
+        "id": "2128934716216943092",
+        "url": "https://x.com/kunchenguid/status/2128934716216943092",
+        "author": {
+          "screen_name": "kunchenguid",
+          "name": "Kun Chen",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+        },
+        "created_at": "2026-12-04T19:29:24.000Z",
+        "text": "i said i'd get a google AI ultra whenever they support 3rd party harnesses\n\npromise delivered",
+        "media": [
+          {
+            "id": "2128933592881594368",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYt90roagAASeav.png?name=orig",
+            "thumbnail_url": null,
+            "width": 333,
+            "height": 302
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130788395710562415",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 225,
+        "reposts": 168,
+        "likes": 3235,
+        "quotes": 73,
+        "views": 238815
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130728055987691671",
+      "url": "https://x.com/kunchenguid/status/2130728055987691671",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-09T18:15:30.000Z",
+      "sort_at": "2026-12-09T18:15:30.000Z",
+      "text": "this is the first time i felt MORE productive on mobile than on desktop",
+      "media": [],
+      "quote": {
+        "id": "2130727130615124128",
+        "url": "https://x.com/getinfinitary/status/2130727130615124128",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-09T18:11:49.000Z",
+        "text": "people call me “tinder with agents”",
+        "media": [
+          {
+            "id": "2130727080010842112",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2130727080010842112/vid/avc1/1080x1920/KuCr5Ec2jf-fH8tb.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130727080010842112/img/hDjyWNEc6oQrUCdI.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 36.016
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130728055987691671",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 0,
+        "likes": 163,
+        "quotes": 0,
+        "views": 11479
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
+    {
+      "id": "2130712172246552965",
+      "url": "https://x.com/kunchenguid/status/2130712172246552965",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-09T17:12:23.000Z",
+      "sort_at": "2026-12-09T17:12:23.000Z",
+      "text": "this is a must read\n\nnot just because of the prompting guide and skill, but to understand how LLM post-training gradually eat the software around it",
+      "media": [],
+      "quote": {
+        "id": "2130377920824877172",
+        "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+        "author": {
+          "screen_name": "ClaudeDevs",
+          "name": "ClaudeDevs",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png"
+        },
+        "created_at": "2026-12-08T19:04:11.000Z",
+        "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2130712172246552965",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 21,
+        "reposts": 24,
+        "likes": 480,
+        "quotes": 0,
+        "views": 59265
+      },
+      "fetched_at": "2026-12-12T22:24:28.901Z"
+    },
     {
       "id": "2130448954802524356",
       "url": "https://x.com/kunchenguid/status/2130448954802524356",
@@ -3343,513 +3876,6 @@
         "views": 2778
       },
       "fetched_at": "2026-11-14T06:37:59.124Z"
-    },
-    {
-      "id": "2121411975444119794",
-      "url": "https://x.com/kunchenguid/status/2121411975444119794",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-14T01:16:43.000Z",
-      "sort_at": "2026-11-14T01:16:43.000Z",
-      "text": "watching sunset over the barrens in wow forever\n\nfeels so good to be in the nature after working a long day in front of a computer",
-      "media": [
-        {
-          "id": "2121410585904787456",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HXDDsCubsAAb3Ke.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 2012,
-          "height": 953
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2121411975444119794",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 12,
-        "reposts": 0,
-        "likes": 152,
-        "quotes": 0,
-        "views": 6765
-      },
-      "fetched_at": "2026-11-14T06:37:59.124Z"
-    },
-    {
-      "id": "2121288938732339605",
-      "url": "https://x.com/kunchenguid/status/2121288938732339605",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-13T17:07:49.000Z",
-      "sort_at": "2026-11-13T17:07:49.000Z",
-      "text": "new video - sharing my full grok bot setup and showing how i use it in a live session here. hope you enjoy!\n\nhttps://youtu.be/_cVWs9pPFDI\n\ni've been thinking of publishing more shorter videos like this to share more often alongside my long coding session videos, so here's another one in the same week! :) let me know if you like it?\n\nthe bots i shared: \n- firstmate: https://x.ai/bot/__4FfrkUdvpdMk6-LKg5r \n- kun: https://x.ai/bot/xK8W0ukRv4iZjglzz-FRE \n- distill anyone: https://x.ai/bot/id4s2QYrPYZsiTqvzIhkt",
-      "media": [
-        {
-          "id": "2121285467530502144",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2121285467530502144/vid/avc1/1920x1080/1BPlQ50zGGKNAsVd.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121285467530502144/img/qh3ZJgXl11i53OFi.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 1495.55
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2121288938732339605",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 15,
-        "reposts": 15,
-        "likes": 231,
-        "quotes": 2,
-        "views": 14126
-      },
-      "fetched_at": "2026-11-13T23:39:12.344Z"
-    },
-    {
-      "id": "2120970648310927519",
-      "url": "https://x.com/kunchenguid/status/2120970648310927519",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-12T20:03:02.000Z",
-      "sort_at": "2026-11-12T20:03:02.000Z",
-      "text": "i found \"executive mindset\" to be the biggest differentiator from people who can use agents super effectively\n\nit comes natural for people who had been an executive of a large org before, but it's counter-intuitive for people who haven't done so\n\na few examples\n\n1. after you send a prompt, do you stare at the chat to see what the agent is doing?\n\nmost agent UX today leads people to do that, but a good executive never watches over an employee's shoulder after they've sent an ask - they are immediately on to the next problem\n\n2. do you rely on chat for important decision making?\n\n\"just chat\" sounds elegant, but there's a reason company executives rarely rely on plain talking for high stake decisions\n\ninstead, they ask the team for documents or presentations. it puts a bit more prep work on the team, but the discussions end up being a lot more efficient\n\n3. when your agent did something wrong, do you curse at it and twist its arms to do it right?\n\nsome successful executives actually do that as well, but they also do something else afterwards - figure out what allowed the mistake to happen in the first place, and stop it at its root\n\n4. do you spend all your time carefully examining everything to make sure the code is bug free?\n\nnow this is getting spicy, but you can pick any popular product on earth and you won't find a single one that's bug free\n\ngood executives accept the calculated risk and invest time in the right workflows to catch bugs early before shipping, get alerts if they happen, and making sure fixes can go out quickly - never make themselves the bottleneck by being the tester\n\nour tools, skills, workflows etc change all the time, but building the right mindset is durable and can help you for a long time\n\nif you aren't clear how to acquire the mindset yet, i recommend starting with asking yourself this when you try to decide to do something or not -\n\n\"if i have 100x more agents doing 100x more work for me every day, how would i do this?\"\n\ndo this enough times, and you'll find yourself actually able to control 100x more agents effectively",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2120970648310927519",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 21,
-        "reposts": 22,
-        "likes": 351,
-        "quotes": 6,
-        "views": 16162
-      },
-      "fetched_at": "2026-11-13T01:54:13.061Z"
-    },
-    {
-      "id": "2120408893859979511",
-      "url": "https://x.com/kunchenguid/status/2120408893859979511",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-11T06:50:50.000Z",
-      "sort_at": "2026-11-11T06:50:50.000Z",
-      "text": "overheard from friends talking about AI in China, and it’s very alarming\n\n- AI short films went massive in China market because of how good the video models are now\n\n- the first wave of people who mastered using AI to generate short films and comics made quite some money because they could produce a lot more content than traditional workflows\n\n- but within just a few months, everybody and their mom could make equally good short films because all the expertise could be written in a markdown file\n\n- when everyone’s more productive, no one actually has an advantage and it’s a race to the bottom. very quickly it became impossible to make money, and everyone’s busier than they were without AI\n\n- the only one making money now is companies like bytedance who owns user demand and distribution. they sell ads to creators who pay to get traffic, and eventually ad spend became 80% of those creators’ operating expense, while AI tokens is less than 5%\n\nso what are the problems here? \n\n1. there’s no moat if you are creating anything with AI\n\nif a human is really good at something, and it’s hard to find more humans who can do the same, they can leverage the scarcity of their skill to get paid very well\n\nbut if AI is good at something, it will be infinitely replicated, so there’s no scarcity hence you can’t really expect a sustainable business by creating anything with AI\n\n2. more creators created more content people actually liked. that’s a good thing\n\nbut the economical benefit of that all got absorbed by the distribution platforms\n\nthere’s a famous chinese poem 遍身罗绮者，不是养蚕人 - it basically says people who dress well aren’t the people making dresses. that’s exactly what’s happening here\n\nif our society doesn’t figure out a better way to distribute wealth, AI will help billionaires become trillionaires while average people become more exhausted than ever",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2120408893859979511",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 258,
-        "reposts": 501,
-        "likes": 4447,
-        "quotes": 116,
-        "views": 309977
-      },
-      "fetched_at": "2026-11-11T15:20:51.705Z"
-    },
-    {
-      "id": "2120393091953963074",
-      "url": "https://x.com/kunchenguid/status/2120393091953963074",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-11T05:48:02.000Z",
-      "sort_at": "2026-11-11T05:48:02.000Z",
-      "text": "more stallion 🐎",
-      "media": [
-        {
-          "id": "2120393088212635648",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HW0mR4cbkAA5-SG.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 2048,
-          "height": 1536
-        }
-      ],
-      "quote": {
-        "id": "2118784380906962957",
-        "url": "https://x.com/kunchenguid/status/2118784380906962957",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-11-06T19:15:36.000Z",
-        "text": "my stallions",
-        "media": [
-          {
-            "id": "2118784377337597952",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HWdvKlba0AAVHY4.jpg?name=orig",
-            "thumbnail_url": null,
-            "width": 2048,
-            "height": 1536
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2120393091953963074",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 25,
-        "reposts": 0,
-        "likes": 150,
-        "quotes": 0,
-        "views": 7941
-      },
-      "fetched_at": "2026-11-11T15:20:51.705Z"
-    },
-    {
-      "id": "2120282144526475590",
-      "url": "https://x.com/kunchenguid/status/2120282144526475590",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-10T22:27:10.000Z",
-      "sort_at": "2026-11-10T22:27:10.000Z",
-      "text": "seeing a lot of people reporting great success with this!",
-      "media": [],
-      "quote": {
-        "id": "2119924895060795492",
-        "url": "https://x.com/kunchenguid/status/2119924895060795492",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-11-09T22:47:35.000Z",
-        "text": "this is a really good prompt you can use to feel the power of fable 5.2 btw!\n\ni'd send it as - \n\n\"audit and find implicit state machines in this <codebase/directory/module> that would drive concrete improvements if made explicit. explain before/after of each one and discuss with me in lavish-axi. fewer words, big visuals\"\n\nlavish-axi is optional, but it makes the results a lot easier for you to understand and decide on. https://github.com/kunchenguid/lavish-axi \n\nfable 5.2 is really good at identifying real problems and ignore noise, and it explains them in a very intuitive way\n\nexample of a good clean up identified in firstmate repo here",
-        "media": [
-          {
-            "id": "2119924126009978880",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HWt7wsGa8AAEE37.jpg?name=orig",
-            "thumbnail_url": null,
-            "width": 1169,
-            "height": 1018
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2120282144526475590",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 6,
-        "reposts": 1,
-        "likes": 118,
-        "quotes": 0,
-        "views": 17786
-      },
-      "fetched_at": "2026-11-11T15:20:51.705Z"
-    },
-    {
-      "id": "2119924895060795492",
-      "url": "https://x.com/kunchenguid/status/2119924895060795492",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-09T22:47:35.000Z",
-      "sort_at": "2026-11-09T22:47:35.000Z",
-      "text": "this is a really good prompt you can use to feel the power of fable 5.2 btw!\n\ni'd send it as - \n\n\"audit and find implicit state machines in this <codebase/directory/module> that would drive concrete improvements if made explicit. explain before/after of each one and discuss with me in lavish-axi. fewer words, big visuals\"\n\nlavish-axi is optional, but it makes the results a lot easier for you to understand and decide on. https://github.com/kunchenguid/lavish-axi \n\nfable 5.2 is really good at identifying real problems and ignore noise, and it explains them in a very intuitive way\n\nexample of a good clean up identified in firstmate repo here",
-      "media": [
-        {
-          "id": "2119924126009978880",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWt7wsGa8AAEE37.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 1169,
-          "height": 1018
-        }
-      ],
-      "quote": {
-        "id": "2116552016218710389",
-        "url": "https://x.com/steveruizok/status/2116552016218710389",
-        "author": {
-          "screen_name": "steveruizok",
-          "name": "Steve Ruiz",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1998689716229558272/GSFU7BiZ_200x200.jpg"
-        },
-        "created_at": "2026-10-31T15:24:58.000Z",
-        "text": "good prompt \"find all of the implicit state machines in my app\"",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2119924895060795492",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 11,
-        "reposts": 33,
-        "likes": 750,
-        "quotes": 7,
-        "views": 36685
-      },
-      "fetched_at": "2026-11-10T17:55:31.021Z"
-    },
-    {
-      "id": "2119899659170918911",
-      "url": "https://x.com/kunchenguid/status/2119899659170918911",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-09T21:07:19.000Z",
-      "sort_at": "2026-11-09T21:07:19.000Z",
-      "text": "this is actually what a lot of startups today are building now...",
-      "media": [
-        {
-          "id": "2119898454529130496",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119898454529130496/vid/avc1/1920x1080/B0c76aa7XQPTwSg9.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119898454529130496/img/UiR1TFR2PT6faCSi.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 13.643
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2119899659170918911",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 10,
-        "reposts": 5,
-        "likes": 63,
-        "quotes": 1,
-        "views": 8753
-      },
-      "fetched_at": "2026-11-10T17:55:31.021Z"
-    },
-    {
-      "id": "2119869732014973156",
-      "url": "https://x.com/kunchenguid/status/2119869732014973156",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-09T19:08:24.000Z",
-      "sort_at": "2026-11-09T19:08:24.000Z",
-      "text": "hmm wait.. but why isn't it called fable 5.5? what's up with these version numbers?",
-      "media": [],
-      "quote": null,
-      "reply_to_id": "2119869391127089167",
-      "thread_root_id": "2119869391127089167",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 10,
-        "reposts": 0,
-        "likes": 17,
-        "quotes": 0,
-        "views": 2641
-      },
-      "fetched_at": "2026-11-10T17:55:31.021Z"
-    },
-    {
-      "id": "2119869391127089167",
-      "url": "https://x.com/kunchenguid/status/2119869391127089167",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-09T19:07:02.000Z",
-      "sort_at": "2026-11-09T19:07:02.000Z",
-      "text": "holy crap... fable 5.2 ended up being the first meaningful model update since opus 5.5\n\nthis is almost GG for other labs. only anthropic can top anthropic now",
-      "media": [],
-      "quote": {
-        "id": "2119867114450268322",
-        "url": "https://x.com/claudeai/status/2119867114450268322",
-        "author": {
-          "screen_name": "claudeai",
-          "name": "Claude",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
-        },
-        "created_at": "2026-11-09T18:57:59.000Z",
-        "text": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, designed to tackle the most daunting technical challenges.\n\nThey’re capable collaborators on ambitious projects in many fields, and show improvements in areas like coding, reasoning, and vision.",
-        "media": [
-          {
-            "id": "2119862225028452352",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1920x1080/E6naF0FCPw_qRYv0.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/media/HWtIJNLWUAAcc7I.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 18.52
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2119869391127089167",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 10,
-        "reposts": 6,
-        "likes": 228,
-        "quotes": 0,
-        "views": 17130
-      },
-      "fetched_at": "2026-11-10T17:55:31.021Z"
-    },
-    {
-      "id": "2119661784470835261",
-      "url": "https://x.com/kunchenguid/status/2119661784470835261",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-09T05:22:05.000Z",
-      "sort_at": "2026-11-09T05:22:05.000Z",
-      "text": "i had made many guesses for what might bust the AI bubble\n\nthis was not on my list..",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2119661784470835261",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 23,
-        "reposts": 6,
-        "likes": 236,
-        "quotes": 0,
-        "views": 25524
-      },
-      "fetched_at": "2026-11-09T18:53:40.289Z"
-    },
-    {
-      "id": "2119490886593814934",
-      "url": "https://x.com/kunchenguid/status/2119490886593814934",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-08T18:03:00.000Z",
-      "sort_at": "2026-11-08T18:03:00.000Z",
-      "text": "new video is up! it's been a while i know i know :) \n\nthis time i'm sharing a guide for how to do a multi-machine setup, which allowed me to keep agents running and stay productive anywhere i go\n\nYT: https://youtu.be/UvcH1hKM-mQ",
-      "media": [
-        {
-          "id": "2119338380400234496",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119338380400234496/vid/avc1/1920x1080/tcpwhFSB2faUfTg9.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119338380400234496/img/NDWW4uVbz3mLviXx.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 1001.733
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2119490886593814934",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 16,
-        "reposts": 9,
-        "likes": 205,
-        "quotes": 0,
-        "views": 7248
-      },
-      "fetched_at": "2026-11-09T00:58:34.785Z"
-    },
-    {
-      "id": "2119448683918049412",
-      "url": "https://x.com/petergyang/status/2119448683918049412",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "petergyang",
-        "name": "Peter Yang",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1454103621516206083/_klMwpkk_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-11-08T15:15:18.000Z",
-      "sort_at": "2026-11-08T18:02:59.000Z",
-      "text": "“Both of my parents each got diagnosed with cancer within a week of each other.”\n\nAshley is the VP of Product at @OpenAI for Health and this is a very special episode for me. We talked about how we both use AI to help our parents fight cancer — including preparing for doctor visits, researching treatments, and coping with our emotions as caregivers. Topics we discussed:\n\n→ Do doctors mind when patients bring AI research?\n\n→ How ChatGPT caught a risky treatment before it was given\n\n→ How to make time for your parents with a demanding job\n\nSome quotes from Ashley:\n\n“I always felt like there was no more time in the day. Then someone gets sick and you realize what you can make time for and what can drop.”\n\n“You also have to care for yourself as a caregiver. You have to make sure you’re budgeting time for your own mental health.”\n\n“The treatment she was about to be given would have had a really bad contraindication. She narrowly avoided it because she ran it through Chat.”\n\n📌 Watch now: https://youtu.be/pR7NCYKsA3o\n\nThanks to our sponsors:\n\n@meetgranola: AI meeting notes that don’t suck https://granola.ai/peter\n\n@RiversidedotFM: All-in-one AI studio for podcasts and video https://creators.riverside.com/PeterYang",
-      "media": [
-        {
-          "id": "2119448610710687745",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119448610710687745/vid/avc1/1920x1080/z0fZ-ZJmNUwHqtBr.mp4?tag=16",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119448610710687745/img/qrHehN66AQzNkOPZ.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 31.164
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2119448683918049412",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 22,
-        "reposts": 27,
-        "likes": 191,
-        "quotes": 8,
-        "views": 65337
-      },
-      "fetched_at": "2026-11-09T00:58:34.785Z"
     }
   ]
 }
