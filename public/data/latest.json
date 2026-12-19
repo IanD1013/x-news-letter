@@ -1,6 +1,120 @@
 {
-  "generated_at": "2026-12-18T09:48:08.215Z",
+  "generated_at": "2026-12-19T18:32:21.079Z",
   "posts": [
+    {
+      "id": "2134176456708428010",
+      "url": "https://x.com/kunchenguid/status/2134176456708428010",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-19T06:38:13.000Z",
+      "sort_at": "2026-12-19T06:38:13.000Z",
+      "text": "real time voice call with agents is going to be the future\n\ni thought it would feel similar to speech-to-text like whisper, but it's not\n\nit's a completely different experience, and feels a lot more natural",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134176456708428010",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 26,
+        "reposts": 3,
+        "likes": 127,
+        "quotes": 0,
+        "views": 7461
+      },
+      "fetched_at": "2026-12-19T18:32:20.476Z"
+    },
+    {
+      "id": "2134036211354550583",
+      "url": "https://x.com/kunchenguid/status/2134036211354550583",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-18T21:20:55.000Z",
+      "sort_at": "2026-12-18T21:20:55.000Z",
+      "text": "conflict resolution is so easy with agents\n\ni just got two guys arguing with each other, both of them back-channel escalated to me... \n\nbut with human ego it usually doesn't resolve so quickly",
+      "media": [
+        {
+          "id": "2134035670498938880",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ2eIr4aEAAeV8v.png?name=orig",
+          "thumbnail_url": null,
+          "width": 512,
+          "height": 336
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134036211354550583",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 6,
+        "reposts": 1,
+        "likes": 28,
+        "quotes": 0,
+        "views": 4235
+      },
+      "fetched_at": "2026-12-19T18:32:20.476Z"
+    },
+    {
+      "id": "2133988416572494015",
+      "url": "https://x.com/kunchenguid/status/2133988416572494015",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-18T18:11:00.000Z",
+      "sort_at": "2026-12-18T18:11:00.000Z",
+      "text": "it’s very interesting to see that openai is betting on user interaction being the paradigm shift\n\nso many models can code now, but not every one can work with you in real time\n\npretty bullish where they are heading!",
+      "media": [],
+      "quote": {
+        "id": "2133960979360985268",
+        "url": "https://x.com/OpenAI/status/2133960979360985268",
+        "author": {
+          "screen_name": "OpenAI",
+          "name": "OpenAI",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
+        },
+        "created_at": "2026-12-18T16:21:59.000Z",
+        "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://openai.com/index/introducing-gpt-live-1-2/",
+        "media": [
+          {
+            "id": "2133954462444339200",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133954462444339200/vid/avc1/1920x1080/xns_NnRT2STSk6RS.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133954462444339200/img/yT7FOc2xrEOLB1Er.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 76.326
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2133988416572494015",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 16,
+        "reposts": 7,
+        "likes": 173,
+        "quotes": 0,
+        "views": 10274
+      },
+      "fetched_at": "2026-12-19T18:32:20.476Z"
+    },
     {
       "id": "2133814221569941991",
       "url": "https://x.com/kunchenguid/status/2133814221569941991",
@@ -3855,111 +3969,6 @@
         "views": 17862
       },
       "fetched_at": "2026-11-24T23:03:51.566Z"
-    },
-    {
-      "id": "2124549720664383562",
-      "url": "https://x.com/kunchenguid/status/2124549720664383562",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-22T17:05:00.000Z",
-      "sort_at": "2026-11-22T17:05:00.000Z",
-      "text": "just published a deep dive video on how i use an important skill \"/vision\"\n\nif your agents keep asking you for decisions and your judgment is becoming a bottleneck, this is a solution that helped me tremendously\n\nYT link: https://youtu.be/X3bhjQbxnMg\n\nenjoy!",
-      "media": [
-        {
-          "id": "2124466406599389184",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2124466406599389184/vid/avc1/1920x1080/rODlYxXbFbL-qqSA.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2124466406599389184/img/pZbzlJnZaj5wfQuK.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 1662.9
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2124549720664383562",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 14,
-        "reposts": 8,
-        "likes": 226,
-        "quotes": 0,
-        "views": 8213
-      },
-      "fetched_at": "2026-11-22T22:30:21.836Z"
-    },
-    {
-      "id": "2124338563932442781",
-      "url": "https://x.com/kunchenguid/status/2124338563932442781",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-22T03:05:56.000Z",
-      "sort_at": "2026-11-22T03:05:56.000Z",
-      "text": "can you confirm this greenlight includes using one orchestrator thread running claude that automate spawning child agy sessions without user interaction?\n\nif this is the truth, then the official TOS and a lot of the google developer forum responses are misinformation, because they contradict",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2124338563932442781",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 4,
-        "reposts": 2,
-        "likes": 43,
-        "quotes": 0,
-        "views": 3741
-      },
-      "fetched_at": "2026-11-22T08:04:46.703Z"
-    },
-    {
-      "id": "2124297579219526013",
-      "url": "https://x.com/kunchenguid/status/2124297579219526013",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-22T00:23:05.000Z",
-      "sort_at": "2026-11-22T00:23:05.000Z",
-      "text": "4.5 years later, riemann hypothesis got solved\n\nbut so far openai hasn’t said a single thing about it, because it’s anthropic that solved it\n\nwhen can we set aside the differences and the ego, and just celebrate great achievements together as humankind?",
-      "media": [],
-      "quote": {
-        "id": "1488952117377126401",
-        "url": "https://x.com/sama/status/1488952117377126401",
-        "author": {
-          "screen_name": "sama",
-          "name": "Sam Altman",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg"
-        },
-        "created_at": "2022-02-02T19:07:02.000Z",
-        "text": "riemann hypothesis wen",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2124297579219526013",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "quotes": 0,
-        "views": null
-      },
-      "fetched_at": "2026-11-22T00:23:31.286Z"
     }
   ]
 }
