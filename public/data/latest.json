@@ -1,6 +1,117 @@
 {
-  "generated_at": "2026-12-19T18:32:21.079Z",
+  "generated_at": "2026-12-20T06:32:26.693Z",
   "posts": [
+    {
+      "id": "2134457402569138509",
+      "url": "https://x.com/whoajack/status/2134457402569138509",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "whoajack",
+        "name": "whoajack",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1673329729682767873/iRmtZKYm_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-20T01:14:35.000Z",
+      "sort_at": "2026-12-20T06:32:26.043Z",
+      "text": "is pretty cool being able to work with my grok bots (and by extension my infinitary group) from our tesla. while driving home from dinner (via fsd) my doctor bot pinged me out of nowhere to ask me something. game him some work from west side highway. later at supercharger did some more testing :-)",
+      "media": [
+        {
+          "id": "2134457271933419520",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 46.715
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134457402569138509",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 7,
+        "quotes": 0,
+        "views": 849
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
+    {
+      "id": "2134391410791219258",
+      "url": "https://x.com/SpiderCrypto0x/status/2134391410791219258",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "SpiderCrypto0x",
+        "name": "SpiderCrypto",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2108402970216058880/f4-YvSsw_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-19T20:52:22.000Z",
+      "sort_at": "2026-12-20T06:32:26.043Z",
+      "text": "After trying @Raycast, @Paseo_sh, @t3dotcodes, @orca_build , @getinfinitary, @herdrdev, and @AmpCode , I think I like @getinfinitary the most.\n\nI think I like infinitary because it helps me think like a product manager and running an engineering team. It let's me focus on what I want to build while a lead agent handles the delgation, coordination, and testing. \n\nRunning multiple agents is easy now. \n\nStill love T3 for code review.\n\nHere's my take on all seven.",
+      "media": [
+        {
+          "id": "2134390375129530368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2160,
+          "height": 2700
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134391410791219258",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1933
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
+    {
+      "id": "2134422483721933279",
+      "url": "https://x.com/kunchenguid/status/2134422483721933279",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-19T22:55:50.000Z",
+      "sort_at": "2026-12-19T22:55:50.000Z",
+      "text": "\"save cost by using a cheaper model\" is often a delusion, especially when the model choice is by vibes\n\na cheaper model may get the same results as a better model 9 out of 10 times. but that one failed case can cost you way more than what the 9 cases saved\n\nyou'd be spending extra time reading a proposal that's hard to understand or don't give you the right options\n\nyou'd be shipping a bug that causes a problem that needs an expensive recovery\n\nyou'd be slowly degrading your codebase that makes every future change more costly\n\ni think the scenario where applying a cheaper model makes sense is for automations that have predictable input/output patterns. then you can build an eval to really understand how well the cheaper model does and whether you can accept the tradeoff\n\nfor day to day interactive usage, just opus 5.5 all the way is a pretty good default at this point",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134422483721933279",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 24,
+        "reposts": 5,
+        "likes": 114,
+        "quotes": 3,
+        "views": 7141
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
     {
       "id": "2134176456708428010",
       "url": "https://x.com/kunchenguid/status/2134176456708428010",
@@ -3854,121 +3965,6 @@
         "views": 16302
       },
       "fetched_at": "2026-11-27T22:04:13.692Z"
-    },
-    {
-      "id": "2125378087689068798",
-      "url": "https://x.com/kunchenguid/status/2125378087689068798",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-24T23:56:38.000Z",
-      "sort_at": "2026-11-24T23:56:38.000Z",
-      "text": "i'm now pretty convinced that one of the most important metrics to watch out for in your codebases when most work is done by agents is -\n\nmedian $ cost per task\n\nthis screenshot is one of my recent codebases which grew from 100k to 1M lines of code over the past month from intense development\n\nthe median $ cost of a task kept growing as well. and each time i noticed it was rising, i did some analysis to understand why, and did optimizations to drive it back down\n\nmy task cost is actually pretty high because the repo is a cross-platform app and most features need to work on mac, linux, windows, and mobile\n\ni'm reasonably happy that the cost only rose by 70% when the codebase is now 10x complexity. it wouldn't have been possible without lots of optimizations, because agents by default don't care about long term maintainability (explained in a previous tweet)\n\nif i had left it unchecked, every task would have become a lot slower and more costly, and i wouldn't have been able to keep the pace of development\n\na prompt you can use to start understanding what's happening with your work -\n\n\"look at my past month's agent sessions' usage stats in this codebase to calculate a 7d sliding window median $ cost per task and report it as a chart\"",
-      "media": [
-        {
-          "id": "2125376612917182464",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HX7axMraAAATRPe.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 1165,
-          "height": 481
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2125378087689068798",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 40,
-        "reposts": 11,
-        "likes": 254,
-        "quotes": 1,
-        "views": 13126
-      },
-      "fetched_at": "2026-11-25T17:21:46.886Z"
-    },
-    {
-      "id": "2125282481230565699",
-      "url": "https://x.com/kunchenguid/status/2125282481230565699",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-24T17:36:44.000Z",
-      "sort_at": "2026-11-24T17:36:44.000Z",
-      "text": "why would anyone question that heat can travel through a vacuum\n\nwhen you can literally look at the sun and feel how much heat is traveling to you?",
-      "media": [],
-      "quote": {
-        "id": "2117232243907125289",
-        "url": "https://x.com/broudsov/status/2117232243907125289",
-        "author": {
-          "screen_name": "broudsov",
-          "name": "Jan Broersen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2099231027650555913/VL6f3v6r_200x200.jpg"
-        },
-        "created_at": "2026-11-02T12:27:57.000Z",
-        "text": "My respect for Elon Musk has mostly vanished, but I still thought that at least he is a good engineer (Teslas are great cars). But that last bit also got a blow after hearing him say that it is easier to \"cool things down\" in space. The opposite is true. A vacuum is the best possible isolator. In space you can only dissipate heat through radiation. It is extremely unlikely these data centers in space will ever happen (and certainly not in our lifetimes).",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2125282481230565699",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 127,
-        "reposts": 12,
-        "likes": 2252,
-        "quotes": 7,
-        "views": 340664
-      },
-      "fetched_at": "2026-11-24T23:03:51.566Z"
-    },
-    {
-      "id": "2125083561611141274",
-      "url": "https://x.com/kunchenguid/status/2125083561611141274",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-24T04:26:17.000Z",
-      "sort_at": "2026-11-24T04:26:17.000Z",
-      "text": "tl;dr of the article is AI just solved the riemann hypothesis while no human could, and it's way harder than most of our industries' problems, so we have superintelligence\n\ntbh i don't buy this, and here's why - \n\nLLMs we have today are trained through two stages: pre-training and post-training. if you want a simple mental model - pre-training teaches wisdom, and post-training teaches behaviors\n\nsolving the riemann hypothesis is proof that our pre-training is already quite incredible, although i think even there we still have a lot more to do in terms of multi-modality and physical world modeling\n\npost-training however is quite a mess. i explained in many of my previous tweets the limitations of the current RLVR pipelines. it's why the same AI that can solve riemann hypothesis would still produce useless comments, bad test cases, and slop writing etc etc\n\nwhat we have is something highly intelligent in theory, but still suck at many real world tasks, because the behaviors required to do well in those tasks had to be taught one by one\n\nagentic coding, browser use, computer use, 3d modeling - each skill had to be trained in the labs through predefined RL environments. the models can't really learn these skills on the fly like how a 16yr-old human can learn how to drive with just a few days\n\nit doesn't look like we already have these fundamental problems figured out yet. and it's unclear that being able to solve the riemann hypothesis proves there are viable solutions to these unknowns\n\nall in all, i think what we have is already super exciting, but it's still early to say we have superintelligence figured out. what do you think? do you feel you have superintelligence at hand?",
-      "media": [],
-      "quote": {
-        "id": "2124636606959345776",
-        "url": "https://x.com/alexandr_wang/status/2124636606959345776",
-        "author": {
-          "screen_name": "alexandr_wang",
-          "name": "Alexandr Wang",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1631421210205749248/uohbT_40_200x200.jpg"
-        },
-        "created_at": "2026-11-22T22:50:15.000Z",
-        "text": "https://x.com/i/article/2124634870681063424",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2125083561611141274",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 36,
-        "reposts": 13,
-        "likes": 251,
-        "quotes": 0,
-        "views": 17862
-      },
-      "fetched_at": "2026-11-24T23:03:51.566Z"
     }
   ]
 }

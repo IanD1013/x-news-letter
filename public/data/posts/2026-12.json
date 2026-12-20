@@ -2,6 +2,117 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2134457402569138509",
+      "url": "https://x.com/whoajack/status/2134457402569138509",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "whoajack",
+        "name": "whoajack",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1673329729682767873/iRmtZKYm_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-20T01:14:35.000Z",
+      "sort_at": "2026-12-20T06:32:26.043Z",
+      "text": "is pretty cool being able to work with my grok bots (and by extension my infinitary group) from our tesla. while driving home from dinner (via fsd) my doctor bot pinged me out of nowhere to ask me something. game him some work from west side highway. later at supercharger did some more testing :-)",
+      "media": [
+        {
+          "id": "2134457271933419520",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 46.715
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134457402569138509",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 7,
+        "quotes": 0,
+        "views": 849
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
+    {
+      "id": "2134391410791219258",
+      "url": "https://x.com/SpiderCrypto0x/status/2134391410791219258",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "SpiderCrypto0x",
+        "name": "SpiderCrypto",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2108402970216058880/f4-YvSsw_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-19T20:52:22.000Z",
+      "sort_at": "2026-12-20T06:32:26.043Z",
+      "text": "After trying @Raycast, @Paseo_sh, @t3dotcodes, @orca_build , @getinfinitary, @herdrdev, and @AmpCode , I think I like @getinfinitary the most.\n\nI think I like infinitary because it helps me think like a product manager and running an engineering team. It let's me focus on what I want to build while a lead agent handles the delgation, coordination, and testing. \n\nRunning multiple agents is easy now. \n\nStill love T3 for code review.\n\nHere's my take on all seven.",
+      "media": [
+        {
+          "id": "2134390375129530368",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2160,
+          "height": 2700
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134391410791219258",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1933
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
+    {
+      "id": "2134422483721933279",
+      "url": "https://x.com/kunchenguid/status/2134422483721933279",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-19T22:55:50.000Z",
+      "sort_at": "2026-12-19T22:55:50.000Z",
+      "text": "\"save cost by using a cheaper model\" is often a delusion, especially when the model choice is by vibes\n\na cheaper model may get the same results as a better model 9 out of 10 times. but that one failed case can cost you way more than what the 9 cases saved\n\nyou'd be spending extra time reading a proposal that's hard to understand or don't give you the right options\n\nyou'd be shipping a bug that causes a problem that needs an expensive recovery\n\nyou'd be slowly degrading your codebase that makes every future change more costly\n\ni think the scenario where applying a cheaper model makes sense is for automations that have predictable input/output patterns. then you can build an eval to really understand how well the cheaper model does and whether you can accept the tradeoff\n\nfor day to day interactive usage, just opus 5.5 all the way is a pretty good default at this point",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134422483721933279",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 24,
+        "reposts": 5,
+        "likes": 114,
+        "quotes": 3,
+        "views": 7141
+      },
+      "fetched_at": "2026-12-20T06:32:26.043Z"
+    },
+    {
       "id": "2134176456708428010",
       "url": "https://x.com/kunchenguid/status/2134176456708428010",
       "creator": "kunchenguid",
