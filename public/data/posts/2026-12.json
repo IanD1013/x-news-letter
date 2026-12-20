@@ -2,6 +2,62 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2134778383515160677",
+      "url": "https://x.com/kunchenguid/status/2134778383515160677",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-20T22:30:03.000Z",
+      "sort_at": "2026-12-20T22:30:03.000Z",
+      "text": "another high value prompt i started running as a weekly automation\n\nthis one can continuously smooth out the architecture in every corner of your repo\n\n\"analyze changes we’ve been making to the codebase in the past week, identify areas that repeatedly received patches, assess whether the problems have a deeper architectural cause, then propose improvements that can prevent the whole class of problems in a structural way. show me these proposals as before vs after SVG architectural diagrams with big pictures fewer words and let me decide which ones to take\"",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134778383515160677",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 3,
+        "quotes": 0,
+        "views": 219
+      },
+      "fetched_at": "2026-12-20T22:31:49.629Z"
+    },
+    {
+      "id": "2134745330206072937",
+      "url": "https://x.com/kunchenguid/status/2134745330206072937",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-20T20:18:43.000Z",
+      "sort_at": "2026-12-20T20:18:43.000Z",
+      "text": "if you are building software, you really need to think about what your software stands for\n\nwhen everyone is building the same thing, why do people pick yours? people keep talking about “moat”, and no one has a real answer for what they can actually build as moat \n\nbut this question has been solved long ago -\n\nwhen people drink redbull, you think they drink it because of the actual product? you think competitors can beat redbull by making the drink more tasty?\n\nno. they drink it because they want to feel like a real athlete. that’s what redbull shows them in all its ads and storytelling\n\nthe same is coming for software. everything is a commodity, even frontier LLMs. every agent harness, every ADE, every app - they will all do the same thing\n\nto win over people’s hearts, you need to answer - what do you stand for?",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2134745330206072937",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 5,
+        "likes": 72,
+        "quotes": 4,
+        "views": 4052
+      },
+      "fetched_at": "2026-12-20T22:31:49.629Z"
+    },
+    {
       "id": "2134457402569138509",
       "url": "https://x.com/whoajack/status/2134457402569138509",
       "creator": "kunchenguid",
@@ -686,6 +742,80 @@
         "views": 5999
       },
       "fetched_at": "2026-12-18T09:48:06.655Z"
+    },
+    {
+      "id": "2132881798661374112",
+      "url": "https://x.com/kunchenguid/status/2132881798661374112",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-15T16:53:42.000Z",
+      "sort_at": "2026-12-15T16:53:42.000Z",
+      "text": "it then used blender to create 3d scenes, image and voice models to create necessary assets, then put them together - i had no idea of this is how you make such a video until i saw the result\n\nyou can see a summary of how it's made here https://github.com/kunchenguid/reav/tree/main/docs/launch-film",
+      "media": [
+        {
+          "id": "2132881129820786688",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZmEFksaEAAfpkv.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1076,
+          "height": 354
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2132881796840980744",
+      "thread_root_id": "2132881795163336759",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 1,
+        "likes": 37,
+        "quotes": 0,
+        "views": 6503
+      },
+      "fetched_at": "2026-12-20T22:31:50.125Z"
+    },
+    {
+      "id": "2132881796840980744",
+      "url": "https://x.com/kunchenguid/status/2132881796840980744",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-15T16:53:42.000Z",
+      "sort_at": "2026-12-15T16:53:42.000Z",
+      "text": "the skill \n- broke down the apple video (https://www.youtube.com/watch?v=Q3zwkxqh1t0) \n- extracted its core artistic choices\n- presented this interactive artifact to help me understand it\n- and then created a recipe that can be used to create similar videos",
+      "media": [
+        {
+          "id": "2132880150509608960",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZmDMkebYAABhFX.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2132881795163336759",
+      "thread_root_id": "2132881795163336759",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 54,
+        "quotes": 0,
+        "views": 8135
+      },
+      "fetched_at": "2026-12-20T22:31:50.125Z"
     },
     {
       "id": "2132881795163336759",
