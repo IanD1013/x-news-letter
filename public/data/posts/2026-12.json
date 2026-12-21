@@ -2,6 +2,78 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2134791881909510438",
+      "url": "https://x.com/kunchenguid/status/2134791881909510438",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-20T23:23:41.000Z",
+      "sort_at": "2026-12-20T23:23:41.000Z",
+      "text": "this is a massive update\n\n- live voice call, skydive style\n\n- first collaborative feature: you can now share your card with others as a link\n\n- 700+ other improvements that i can’t list\n\nan active open source community is forming up around infinitary as well!",
+      "media": [],
+      "quote": {
+        "id": "2134787851237863585",
+        "url": "https://x.com/getinfinitary/status/2134787851237863585",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-20T23:07:40.000Z",
+        "text": "Infinitary 0.8.20 is out: 784 changes shipped since 0.8.19.\n\n– Calls with your first mate come to stable releases\n– Share a card as a link\n– See a picture before you send it\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-20/",
+        "media": [
+          {
+            "id": "2134787845894336512",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPDlacAAk3l4.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2134787847458856960",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPJabIAANrD_.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 584,
+            "height": 292
+          },
+          {
+            "id": "2134787848557707264",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPNgaQAA4WFb.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1280,
+            "height": 848
+          },
+          {
+            "id": "2134787849891532800",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPSea0AAHrdG.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 790,
+            "height": 444
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2134791881909510438",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 11,
+        "reposts": 5,
+        "likes": 69,
+        "quotes": 0,
+        "views": 3301
+      },
+      "fetched_at": "2026-12-21T02:17:39.351Z"
+    },
+    {
       "id": "2134778383515160677",
       "url": "https://x.com/kunchenguid/status/2134778383515160677",
       "creator": "kunchenguid",
