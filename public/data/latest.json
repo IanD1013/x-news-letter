@@ -1,6 +1,424 @@
 {
-  "generated_at": "2026-12-21T02:17:39.847Z",
+  "generated_at": "2026-12-23T02:32:41.432Z",
   "posts": [
+    {
+      "id": "2135279166182318521",
+      "url": "https://x.com/kunchenguid/status/2135279166182318521",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T07:39:59.000Z",
+      "sort_at": "2026-12-22T07:39:59.000Z",
+      "text": "this is a fundamental misunderstanding of what “taste” really is\n\nthings that look amazing today will cease to amaze people tomorrow, because no one will be amazed by something everyone can create. there’s no such world where “everything is tasteful”\n\nthere will always be a small subset of people who can figure out what stands out and what delights other humans\n\nAI can’t do it because everything AI can do will be mass replicated hence become what defines the average, and “average” will inherently never amaze people",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135279166182318521",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 15,
+        "reposts": 15,
+        "likes": 278,
+        "quotes": 6,
+        "views": 16491
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135236398177550778",
+      "url": "https://x.com/kunchenguid/status/2135236398177550778",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T04:50:02.000Z",
+      "sort_at": "2026-12-22T04:50:02.000Z",
+      "text": "X just started showing me this 😂",
+      "media": [
+        {
+          "id": "2135236395476369409",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHiME_awAEDUph.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1206,
+          "height": 1532
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2135215498619167198",
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "quotes": 0,
+        "views": 1306
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135229567665356917",
+      "url": "https://x.com/kunchenguid/status/2135229567665356917",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T04:22:54.000Z",
+      "sort_at": "2026-12-22T04:22:54.000Z",
+      "text": "famous chinese poem: \n春江水暖鸭先知\n\ntranslated: \nwhen my internet outage is over, my agents are the first to know",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135229567665356917",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 12,
+        "reposts": 2,
+        "likes": 52,
+        "quotes": 0,
+        "views": 5390
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135217183479435272",
+      "url": "https://x.com/kunchenguid/status/2135217183479435272",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T03:33:41.000Z",
+      "sort_at": "2026-12-22T03:33:41.000Z",
+      "text": "that incident report is also a joke\n\nETA? don’t know\nstatus? don’t know\ncause? it snowed, so of course your internet can’t work",
+      "media": [],
+      "quote": null,
+      "reply_to_id": "2135215498619167198",
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1517
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135193149463212410",
+      "url": "https://x.com/getinfinitary/status/2135193149463212410",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "getinfinitary",
+        "name": "Infinitary",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-22T01:58:11.000Z",
+      "sort_at": "2026-12-22T03:33:40.000Z",
+      "text": "to use opus 5.6 in infinitary, you don’t need an app update\n\nfirst make sure your claude code cli is up to date and shows the new models in its TUI\n\nthen go to infinitary settings and click “stop” and start infinitary again, the model catalog should refresh\n\n@kunchenguid will improve this experience as soon as his internet is back",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135193149463212410",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 9,
+        "reposts": 4,
+        "likes": 58,
+        "quotes": 1,
+        "views": 3537
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135215498619167198",
+      "url": "https://x.com/kunchenguid/status/2135215498619167198",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T03:26:59.000Z",
+      "sort_at": "2026-12-22T03:26:59.000Z",
+      "text": "people in the great seattle area -\n\nwhich provider do you use for internet that been stable throughout the years? \n\n@comcast @Xfinity has been down for more than 24h which is unacceptable for me who runs everything from home",
+      "media": [
+        {
+          "id": "2135215467598131200",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHPJ6kbMAAVkT3.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1206,
+          "height": 567
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 34,
+        "reposts": 1,
+        "likes": 50,
+        "quotes": 0,
+        "views": 11650
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135166716548411661",
+      "url": "https://x.com/kunchenguid/status/2135166716548411661",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T00:13:09.000Z",
+      "sort_at": "2026-12-22T00:13:09.000Z",
+      "text": "finally, a stable for my stallions",
+      "media": [
+        {
+          "id": "2135166659858173952",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaGiw7kakAAWkif.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2048,
+          "height": 1536
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135166716548411661",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 18,
+        "reposts": 6,
+        "likes": 279,
+        "quotes": 0,
+        "views": 10702
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135147415099646155",
+      "url": "https://x.com/kunchenguid/status/2135147415099646155",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T22:56:27.000Z",
+      "sort_at": "2026-12-21T22:56:27.000Z",
+      "text": "people who like to stay with themselves are introverts\n\npeople who like to stay with other people are extroverts \n\npeople who like to stay with their agents are:",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135147415099646155",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 36,
+        "reposts": 2,
+        "likes": 48,
+        "quotes": 0,
+        "views": 8578
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135104020553650465",
+      "url": "https://x.com/kunchenguid/status/2135104020553650465",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T20:04:01.000Z",
+      "sort_at": "2026-12-21T20:04:01.000Z",
+      "text": "NOOOOO\n\nseattle snow took down my internet today\n\nNOOOOO",
+      "media": [],
+      "quote": {
+        "id": "2135097185549070631",
+        "url": "https://x.com/claudeai/status/2135097185549070631",
+        "author": {
+          "screen_name": "claudeai",
+          "name": "Claude",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
+        },
+        "created_at": "2026-12-21T19:36:51.000Z",
+        "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "media": [
+          {
+            "id": "2135085291820003328",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135085291820003328/vid/avc1/1920x1080/6ap-jA-BqnbVVixo.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 15.56
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2135104020553650465",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 12,
+        "reposts": 1,
+        "likes": 77,
+        "quotes": 0,
+        "views": 7218
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135084196607774769",
+      "url": "https://x.com/kunchenguid/status/2135084196607774769",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T18:45:15.000Z",
+      "sort_at": "2026-12-21T18:45:15.000Z",
+      "text": "seattle got like one inch of snow yesterday and now everything’s falling apart \n\npower outage, explosions, cars sliding down the streets, and now my internet is down\n\nwhat other cities do this?",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135084196607774769",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 37,
+        "reposts": 5,
+        "likes": 74,
+        "quotes": 0,
+        "views": 10660
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2134884499267678310",
+      "url": "https://x.com/ssbrouhard/status/2134884499267678310",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "ssbrouhard",
+        "name": "Stephen Brouhard",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2010747252386447360/IjlE-wY9_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-21T05:31:43.000Z",
+      "sort_at": "2026-12-21T18:45:14.000Z",
+      "text": "784 changes in 6 days 👀\n\nI don't know about you, but at some point reading through that many changes starts to feel like reading code.\n\nI dropped the \"What's New\" link into NotebookLM and had it generate this 25 minute audio overview. It does a surprisingly good job of breaking it all down and helping you understand just how big this update is.\n\nAstra 6.3 in Codex built the audio reactive visual in C++ and added English captions using Whisper and FFmpeg. \n\nAnyway if you're like me and want to understand what actually changed without reading through 784 changes, give this a listen.",
+      "media": [
+        {
+          "id": "2134881786085658625",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 1515.171
+        }
+      ],
+      "quote": {
+        "id": "2134787851237863585",
+        "url": "https://x.com/getinfinitary/status/2134787851237863585",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-20T23:07:40.000Z",
+        "text": "Infinitary 0.8.20 is out: 784 changes shipped since 0.8.19.\n\n– Calls with your first mate come to stable releases\n– Share a card as a link\n– See a picture before you send it\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-20/",
+        "media": [
+          {
+            "id": "2134787845894336512",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPDlacAAk3l4.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2134787847458856960",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPJabIAANrD_.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 584,
+            "height": 292
+          },
+          {
+            "id": "2134787848557707264",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPNgaQAA4WFb.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1280,
+            "height": 848
+          },
+          {
+            "id": "2134787849891532800",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPSea0AAHrdG.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 790,
+            "height": 444
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2134884499267678310",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 33,
+        "quotes": 0,
+        "views": 2817
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
     {
       "id": "2134791881909510438",
       "url": "https://x.com/kunchenguid/status/2134791881909510438",
@@ -3607,411 +4025,6 @@
         "views": 271613
       },
       "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127831646179123449",
-      "url": "https://x.com/TomasMann1878/status/2127831646179123449",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "TomasMann1878",
-        "name": "Tom Mann",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2116194822998417408/m1Can8e__200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-01T18:26:12.000Z",
-      "sort_at": "2026-12-01T19:18:40.000Z",
-      "text": "Been loving @kunchenguid's @getinfinitary so far \n\nHe brought the best of firstmate (which I already loved) and made it even better! \n\n👏",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127831646179123449",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 8,
-        "quotes": 0,
-        "views": 1341
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127829658867474819",
-      "url": "https://x.com/VinSpee/status/2127829658867474819",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "VinSpee",
-        "name": "Vince Speelman",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1640393370924138496/9QG9nWZ8_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-01T18:18:18.000Z",
-      "sort_at": "2026-12-01T19:18:40.000Z",
-      "text": "Guys I am STOKED on @kunchenguid's @getinfinitary – It's a first-class evolution of firstmate and it lets me do so much at once. It's like a set of human affordances over agents. I am so psyched.",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127829658867474819",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 2,
-        "likes": 5,
-        "quotes": 0,
-        "views": 1196
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127660416033792197",
-      "url": "https://x.com/kunchenguid/status/2127660416033792197",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-01T07:05:47.000Z",
-      "sort_at": "2026-12-01T07:05:47.000Z",
-      "text": "about 10% of the time, i work with my agent @getinfinitary directly in azeroth as an overlay\n\nok 20% of the time. ok maybe 50%",
-      "media": [
-        {
-          "id": "2127657858678546433",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYb1jLYaYAECkD7.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 2559,
-          "height": 1397
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127660416033792197",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 13,
-        "reposts": 1,
-        "likes": 129,
-        "quotes": 0,
-        "views": 10097
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127631449163718896",
-      "url": "https://x.com/nickxfisher/status/2127631449163718896",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "nickxfisher",
-        "name": "Nick Fisher",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2105891162418802688/rLOAxAy3_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-01T05:10:41.000Z",
-      "sort_at": "2026-12-01T07:05:46.000Z",
-      "text": "@kunchenguid Very impressed with @getinfinitary!  It's making me want to declutter my office to match the clean aesthetic.  A pleasure to work with.",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127631449163718896",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 5,
-        "quotes": 0,
-        "views": 1270
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127624674670756234",
-      "url": "https://x.com/kunchenguid/status/2127624674670756234",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-01T04:43:46.000Z",
-      "sort_at": "2026-12-01T04:43:46.000Z",
-      "text": "antigravity can now be used in almost every normal way within 3p harnesses and orchestrators! \n\nmark my words this is a historic moment and inflection point for google’s AI strategy for consumers \n\nadding support in @getinfinitary immediately",
-      "media": [],
-      "quote": {
-        "id": "2127598572006744189",
-        "url": "https://x.com/_mohansolo/status/2127598572006744189",
-        "author": {
-          "screen_name": "_mohansolo",
-          "name": "Varun Mohan",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__200x200.jpg"
-        },
-        "created_at": "2026-12-01T03:00:03.000Z",
-        "text": "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account.\n\nWe want you to build amazing things with AGY and we hope this helps!",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2127624674670756234",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 23,
-        "reposts": 9,
-        "likes": 451,
-        "quotes": 0,
-        "views": 24465
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127582958324433192",
-      "url": "https://x.com/nicholasren/status/2127582958324433192",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "nicholasren",
-        "name": "nicholasren",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2118268132792127488/l31FHI_J_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-01T01:58:00.000Z",
-      "sort_at": "2026-12-01T02:28:32.103Z",
-      "text": "Started using Infinitary right after this morning's release and I'm already migrating my Firstmate-based workflow. It's great to see ideas from Firstmate, Larvish and your other tools come together in one product with a clear vision. Thank you for the hard work!",
-      "media": [],
-      "quote": {
-        "id": "2127474701236941278",
-        "url": "https://x.com/kunchenguid/status/2127474701236941278",
-        "author": {
-          "screen_name": "kunchenguid",
-          "name": "Kun Chen",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-        },
-        "created_at": "2026-11-30T18:47:50.000Z",
-        "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
-        "media": [
-          {
-            "id": "2127465748721438720",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 96
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2127582958324433192",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 6,
-        "quotes": 0,
-        "views": 258
-      },
-      "fetched_at": "2026-12-01T02:28:32.103Z"
-    },
-    {
-      "id": "2127474719096246497",
-      "url": "https://x.com/kunchenguid/status/2127474719096246497",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-30T18:47:54.000Z",
-      "sort_at": "2026-11-30T18:47:54.000Z",
-      "text": "Infinitary is free and open source\n\nThat is core to my mission. I hope it helps as many people as possible to gain the leverage they need, to achieve their full potential\n\nDownloads: https://getinfinitary.com\nRepo: https://github.com/infinitary-labs/infinitary-apps \nFollow on X: @getinfinitary",
-      "media": [],
-      "quote": null,
-      "reply_to_id": "2127474717649227930",
-      "thread_root_id": "2127474717649227930",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 14,
-        "reposts": 4,
-        "likes": 150,
-        "quotes": 1,
-        "views": 4559
-      },
-      "fetched_at": "2026-12-01T02:28:32.103Z"
-    },
-    {
-      "id": "2127474717649227930",
-      "url": "https://x.com/kunchenguid/status/2127474717649227930",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-30T18:47:53.000Z",
-      "sort_at": "2026-11-30T18:47:53.000Z",
-      "text": "Infinitary thinks fast and slow\n\nIt's designed with System One models like Jev as a core primitive to make many parts of the experience fast and intelligent, while leaving it to the LLMs to work out the meaty problems -",
-      "media": [
-        {
-          "id": "2127472138965884930",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127472138965884930/vid/avc1/1920x1080/k_JpPZSIu_9XMGdN.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127472138965884930/img/DWR509C2nYkSbZM0.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 34
-        }
-      ],
-      "quote": null,
-      "reply_to_id": "2127474715921109040",
-      "thread_root_id": "2127474717649227930",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 25,
-        "quotes": 0,
-        "views": 4010
-      },
-      "fetched_at": "2026-12-01T02:28:32.103Z"
-    },
-    {
-      "id": "2127474711743648127",
-      "url": "https://x.com/kunchenguid/status/2127474711743648127",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-30T18:47:52.000Z",
-      "sort_at": "2026-11-30T18:47:52.000Z",
-      "text": "To leverage the diverse set of AI models available to us to the fullest, Infinitary has built-in complexity-aware, quota-aware, task level model routing\n\nWe choose the models we want to use across different types of tasks, and let Infinitary worry about the selection -",
-      "media": [
-        {
-          "id": "2127470615359893505",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127470615359893505/vid/avc1/1920x1080/KeDf8K2c1DYu5Ox4.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127470615359893505/img/xaGd3-P3dSRVC9p6.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 26
-        }
-      ],
-      "quote": null,
-      "reply_to_id": "2127474709679980573",
-      "thread_root_id": "2127474709679980573",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 32,
-        "quotes": 0,
-        "views": 5766
-      },
-      "fetched_at": "2026-12-03T19:37:28.468Z"
-    },
-    {
-      "id": "2127474709679980573",
-      "url": "https://x.com/kunchenguid/status/2127474709679980573",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-30T18:47:52.000Z",
-      "sort_at": "2026-11-30T18:47:52.000Z",
-      "text": "I believe it's important for ambitious individuals to own our setup, and avoid locking into any particular vendor\n\nInfinitary runs on our own computers, using our own AI subscriptions. We can freely allocate tasks across our machines and models\n\nInfinitary also has an iOS app that can remotely control our entire fleet",
-      "media": [
-        {
-          "id": "2127469895134883840",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127469895134883840/vid/avc1/1920x1080/5ojHhxrHg5_KA6PL.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127469895134883840/img/NXjes2fAVFmkoLdw.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 32
-        }
-      ],
-      "quote": null,
-      "reply_to_id": "2127474707763171719",
-      "thread_root_id": "2127474709679980573",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 44,
-        "quotes": 0,
-        "views": 6182
-      },
-      "fetched_at": "2026-12-03T19:37:28.468Z"
-    },
-    {
-      "id": "2127474701236941278",
-      "url": "https://x.com/kunchenguid/status/2127474701236941278",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-11-30T18:47:50.000Z",
-      "sort_at": "2026-11-30T18:47:50.000Z",
-      "text": "I left my ~20 yrs of big tech career in Apr to pursue a personal mission - empower every individual to achieve their full potential\n\nToday I'm introducing @getinfinitary - the system I built to start making that happen!\n\nI call it \"the endgame harness\". More in thread below!",
-      "media": [
-        {
-          "id": "2127465748721438720",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127465748721438720/vid/avc1/1920x1080/kPin3b9VH4RQwl-V.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127465748721438720/img/-_fOGm-VvfkRjeyk.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 96
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127474701236941278",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 113,
-        "reposts": 69,
-        "likes": 897,
-        "quotes": 26,
-        "views": 53379
-      },
-      "fetched_at": "2026-12-01T02:28:32.103Z"
     }
   ]
 }

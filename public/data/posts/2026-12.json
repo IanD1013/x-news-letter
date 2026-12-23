@@ -2,6 +2,424 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2135279166182318521",
+      "url": "https://x.com/kunchenguid/status/2135279166182318521",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T07:39:59.000Z",
+      "sort_at": "2026-12-22T07:39:59.000Z",
+      "text": "this is a fundamental misunderstanding of what “taste” really is\n\nthings that look amazing today will cease to amaze people tomorrow, because no one will be amazed by something everyone can create. there’s no such world where “everything is tasteful”\n\nthere will always be a small subset of people who can figure out what stands out and what delights other humans\n\nAI can’t do it because everything AI can do will be mass replicated hence become what defines the average, and “average” will inherently never amaze people",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135279166182318521",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 15,
+        "reposts": 15,
+        "likes": 278,
+        "quotes": 6,
+        "views": 16491
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135236398177550778",
+      "url": "https://x.com/kunchenguid/status/2135236398177550778",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T04:50:02.000Z",
+      "sort_at": "2026-12-22T04:50:02.000Z",
+      "text": "X just started showing me this 😂",
+      "media": [
+        {
+          "id": "2135236395476369409",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHiME_awAEDUph.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1206,
+          "height": 1532
+        }
+      ],
+      "quote": null,
+      "reply_to_id": "2135215498619167198",
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "quotes": 0,
+        "views": 1306
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135229567665356917",
+      "url": "https://x.com/kunchenguid/status/2135229567665356917",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T04:22:54.000Z",
+      "sort_at": "2026-12-22T04:22:54.000Z",
+      "text": "famous chinese poem: \n春江水暖鸭先知\n\ntranslated: \nwhen my internet outage is over, my agents are the first to know",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135229567665356917",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 12,
+        "reposts": 2,
+        "likes": 52,
+        "quotes": 0,
+        "views": 5390
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135217183479435272",
+      "url": "https://x.com/kunchenguid/status/2135217183479435272",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T03:33:41.000Z",
+      "sort_at": "2026-12-22T03:33:41.000Z",
+      "text": "that incident report is also a joke\n\nETA? don’t know\nstatus? don’t know\ncause? it snowed, so of course your internet can’t work",
+      "media": [],
+      "quote": null,
+      "reply_to_id": "2135215498619167198",
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 10,
+        "quotes": 0,
+        "views": 1517
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135193149463212410",
+      "url": "https://x.com/getinfinitary/status/2135193149463212410",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "getinfinitary",
+        "name": "Infinitary",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-22T01:58:11.000Z",
+      "sort_at": "2026-12-22T03:33:40.000Z",
+      "text": "to use opus 5.6 in infinitary, you don’t need an app update\n\nfirst make sure your claude code cli is up to date and shows the new models in its TUI\n\nthen go to infinitary settings and click “stop” and start infinitary again, the model catalog should refresh\n\n@kunchenguid will improve this experience as soon as his internet is back",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135193149463212410",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 9,
+        "reposts": 4,
+        "likes": 58,
+        "quotes": 1,
+        "views": 3537
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135215498619167198",
+      "url": "https://x.com/kunchenguid/status/2135215498619167198",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T03:26:59.000Z",
+      "sort_at": "2026-12-22T03:26:59.000Z",
+      "text": "people in the great seattle area -\n\nwhich provider do you use for internet that been stable throughout the years? \n\n@comcast @Xfinity has been down for more than 24h which is unacceptable for me who runs everything from home",
+      "media": [
+        {
+          "id": "2135215467598131200",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHPJ6kbMAAVkT3.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1206,
+          "height": 567
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135215498619167198",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 34,
+        "reposts": 1,
+        "likes": 50,
+        "quotes": 0,
+        "views": 11650
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135166716548411661",
+      "url": "https://x.com/kunchenguid/status/2135166716548411661",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-22T00:13:09.000Z",
+      "sort_at": "2026-12-22T00:13:09.000Z",
+      "text": "finally, a stable for my stallions",
+      "media": [
+        {
+          "id": "2135166659858173952",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaGiw7kakAAWkif.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2048,
+          "height": 1536
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135166716548411661",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 18,
+        "reposts": 6,
+        "likes": 279,
+        "quotes": 0,
+        "views": 10702
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135147415099646155",
+      "url": "https://x.com/kunchenguid/status/2135147415099646155",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T22:56:27.000Z",
+      "sort_at": "2026-12-21T22:56:27.000Z",
+      "text": "people who like to stay with themselves are introverts\n\npeople who like to stay with other people are extroverts \n\npeople who like to stay with their agents are:",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135147415099646155",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 36,
+        "reposts": 2,
+        "likes": 48,
+        "quotes": 0,
+        "views": 8578
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135104020553650465",
+      "url": "https://x.com/kunchenguid/status/2135104020553650465",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T20:04:01.000Z",
+      "sort_at": "2026-12-21T20:04:01.000Z",
+      "text": "NOOOOO\n\nseattle snow took down my internet today\n\nNOOOOO",
+      "media": [],
+      "quote": {
+        "id": "2135097185549070631",
+        "url": "https://x.com/claudeai/status/2135097185549070631",
+        "author": {
+          "screen_name": "claudeai",
+          "name": "Claude",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
+        },
+        "created_at": "2026-12-21T19:36:51.000Z",
+        "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "media": [
+          {
+            "id": "2135085291820003328",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135085291820003328/vid/avc1/1920x1080/6ap-jA-BqnbVVixo.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 15.56
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2135104020553650465",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 12,
+        "reposts": 1,
+        "likes": 77,
+        "quotes": 0,
+        "views": 7218
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2135084196607774769",
+      "url": "https://x.com/kunchenguid/status/2135084196607774769",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-21T18:45:15.000Z",
+      "sort_at": "2026-12-21T18:45:15.000Z",
+      "text": "seattle got like one inch of snow yesterday and now everything’s falling apart \n\npower outage, explosions, cars sliding down the streets, and now my internet is down\n\nwhat other cities do this?",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135084196607774769",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 37,
+        "reposts": 5,
+        "likes": 74,
+        "quotes": 0,
+        "views": 10660
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
+      "id": "2134884499267678310",
+      "url": "https://x.com/ssbrouhard/status/2134884499267678310",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "ssbrouhard",
+        "name": "Stephen Brouhard",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2010747252386447360/IjlE-wY9_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-21T05:31:43.000Z",
+      "sort_at": "2026-12-21T18:45:14.000Z",
+      "text": "784 changes in 6 days 👀\n\nI don't know about you, but at some point reading through that many changes starts to feel like reading code.\n\nI dropped the \"What's New\" link into NotebookLM and had it generate this 25 minute audio overview. It does a surprisingly good job of breaking it all down and helping you understand just how big this update is.\n\nAstra 6.3 in Codex built the audio reactive visual in C++ and added English captions using Whisper and FFmpeg. \n\nAnyway if you're like me and want to understand what actually changed without reading through 784 changes, give this a listen.",
+      "media": [
+        {
+          "id": "2134881786085658625",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 1515.171
+        }
+      ],
+      "quote": {
+        "id": "2134787851237863585",
+        "url": "https://x.com/getinfinitary/status/2134787851237863585",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-20T23:07:40.000Z",
+        "text": "Infinitary 0.8.20 is out: 784 changes shipped since 0.8.19.\n\n– Calls with your first mate come to stable releases\n– Share a card as a link\n– See a picture before you send it\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-20/",
+        "media": [
+          {
+            "id": "2134787845894336512",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPDlacAAk3l4.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2134787847458856960",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPJabIAANrD_.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 584,
+            "height": 292
+          },
+          {
+            "id": "2134787848557707264",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPNgaQAA4WFb.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1280,
+            "height": 848
+          },
+          {
+            "id": "2134787849891532800",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaBKPSea0AAHrdG.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 790,
+            "height": 444
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2134884499267678310",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 33,
+        "quotes": 0,
+        "views": 2817
+      },
+      "fetched_at": "2026-12-23T02:32:40.984Z"
+    },
+    {
       "id": "2134791881909510438",
       "url": "https://x.com/kunchenguid/status/2134791881909510438",
       "creator": "kunchenguid",
