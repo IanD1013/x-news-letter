@@ -1,6 +1,252 @@
 {
-  "generated_at": "2026-12-23T02:32:41.432Z",
+  "generated_at": "2026-12-24T23:33:27.539Z",
   "posts": [
+    {
+      "id": "2136191341193494923",
+      "url": "https://x.com/kunchenguid/status/2136191341193494923",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-24T20:04:38.000Z",
+      "sort_at": "2026-12-24T20:04:38.000Z",
+      "text": "i urge everyone to drop this mindset that using AI somehow makes you a bad engineer\n\nit’s the same as saying using computers makes you a bad accountant, and you gotta calculate numbers by hand - only people who didn’t learn to use computers effectively would say that\n\nby looking at it as “I write better code than AI”, you are implicitly putting yourself in a position to compete with new technology rather than to utilize it\n\nit’s a mindset that separates those who benefit from the advancements vs those who fall behind",
+      "media": [],
+      "quote": {
+        "id": "2135641799796384028",
+        "url": "https://x.com/valyala/status/2135641799796384028",
+        "author": {
+          "screen_name": "valyala",
+          "name": "Aliaksandr Valialkin",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1459096594373091339/M-Qk13Bu_200x200.jpg"
+        },
+        "created_at": "2026-12-23T07:40:58.000Z",
+        "text": "If you use AI for code generation because you believe it writes code better than you, there are bad news for you: you lost control of the code and you are quickly becoming useless as a software engineer.\n\nAI is good for learning of a new codebase - ask questions, validate answers and quickly learn from it.\n\nAI is good for quick running various experiments - ask AI for generating the code for the experiment and for running it.\n\nAI is good for quick vibe coding throwaway prototypes.\n\nAI is good as an additional linter for reviewing your own code.\n\nBut AI is bad as a replacement for your own brain and software engineering skills. The more you rely on AI for generating the code, the dumber you become as a software engineer. If you have skill issues with writing good code, then use AI for improving the missing skills, not for forgetting the remaining skills.",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2136191341193494923",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 32,
+        "reposts": 18,
+        "likes": 275,
+        "quotes": 3,
+        "views": 8709
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2136110515265094127",
+      "url": "https://x.com/sbenodiz/status/2136110515265094127",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "sbenodiz",
+        "name": "saar beno",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2047615148890722306/XC6kRIkA_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-24T14:43:28.000Z",
+      "sort_at": "2026-12-24T20:04:37.000Z",
+      "text": "@MaheshBauti @getinfinitary @kunchenguid 100% agree, increase my productivity significantly. And it works seamless with multiple computer, multiple subs and phones. wow!",
+      "media": [
+        {
+          "id": "2136110501180411904",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaT9LufXEAA4Jhv.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3420,
+          "height": 2130
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2136110515265094127",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 6,
+        "quotes": 0,
+        "views": 1256
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2135985247095316660",
+      "url": "https://x.com/kunchenguid/status/2135985247095316660",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-24T06:25:42.000Z",
+      "sort_at": "2026-12-24T06:25:42.000Z",
+      "text": "the biggest difference i've witnessed from opus 5.6 is that it's a lot more thorough than opus 5.5\n\nthis showed in two ways\n\n1. it LOVES to test its own work before calling it done. this should become obvious enough once you use it so i won't explain too much\n\n2. opus 5.6 is better at retrieving facts to ground its work than opus 5.5\n\ni'll share another comparison for you to see. here i asked both models to analyze how we can improve SEO for getinfinitary dot com\n\nexact same prompt and they each worked on it independently\n\nopus 5.5 spent $3.29\nopus 5.6 spent $6.18\n\n- opus 5.5's report: https://share.getinfinitary.com/c/jsKokTnpi9eBBIesUMkQew#xvJGaotB-vgQqnZlKyjzqNDh6NIXYTmCM7J4K8t6aPQ\n\n- opus 5.6's report: https://share.getinfinitary.com/c/wRLU5eISresFFnktXIg33g#EeHgmHz9suBs0OJi1lHxT5i_GjrgPjJmagg_4Ua0Ujg \n\nthe thing that stood out to me was \n- how opus 5.6 somehow found out my youtube video correlated with an increase in traffic\n- it also found insights about google AI answers, which led to a pretty critical suggestion of writing comparison content, which opus 5.5 missed\n\nso i think i'm going to swap opus 5.5 with 5.6 for planning and implementation tasks as well\n\noverall, 5.6 seems like a win! the only thing i'm not super happy with is the \"safety guardrails\" that can trip more easily - will keep an eye on how this affects real work!",
+      "media": [],
+      "quote": null,
+      "reply_to_id": "2135985244704796700",
+      "thread_root_id": "2135985244704796700",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 68,
+        "quotes": 1,
+        "views": 5272
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2135985244704796700",
+      "url": "https://x.com/kunchenguid/status/2135985244704796700",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-24T06:25:41.000Z",
+      "sort_at": "2026-12-24T06:25:41.000Z",
+      "text": "alright - sonnet 5.6 and opus 5.6. my experience after a lot of real world usage\n\nfirst of all - sonnet 5.6 is a BEAST! \n\ni'm going to explain in depth here, because it really impressed me and i don't think people are talking about it enough\n\n1. i started using sonnet 5.6 as my first mate in @getinfinitary, replacing opus 5.5\n\nhere's a comparison report - https://share.getinfinitary.com/c/7ab1915yCUkACy1j42Abmw#zbk6yERVNT3WAnu12Q_x1hQYPrl8NjZw9XG8T6OvJno \n\nkey differences against opus 5.5:\n\n1. using sonnet 5.6 as first mate is 38% cheaper than opus 5.5\n2. but it's slower because it uses more tokens for the same things. +5s on a typical turn, which is tolerable\n3. sonnet 5.6 won against opus 5.5 on multiple quality dimensions\n\nkey differences against sonnet 5.5:\n\nwhen using sonnet 5.5 (which i also tested as first mate), it typically gives me text response only and almost never does anything proactively to help me with my goal\n\nbut sonnet 5.6 is a lot better at responding with dynamic html artifacts with visuals that are easy to understand\n\nand more impressively, it seems to understand my intent and goals better. very often, it will say \"because i know you are also trying to do XYZ, i think it's better to go with ABC here\" - i feel it's taking care of me in a sense, which is a great feeling\n\noverall, i think i'm switching to sonnet 5.6 as first mate for good\n\nok now let's talk about opus. i'll use the thread below:",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135985244704796700",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 35,
+        "reposts": 9,
+        "likes": 287,
+        "quotes": 1,
+        "views": 30813
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2135858931037769834",
+      "url": "https://x.com/kunchenguid/status/2135858931037769834",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-23T22:03:46.000Z",
+      "sort_at": "2026-12-23T22:03:46.000Z",
+      "text": "people are wondering why latest frontier LLMs obsess over 3d simulations\n\nit's simple -\n1. \"language models\" needs to evolve into \"world models\"\n2. physical world simulation is a pre-requisite to advancing robotics\n3. makes great viral content on social media",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135858931037769834",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 24,
+        "reposts": 5,
+        "likes": 189,
+        "quotes": 2,
+        "views": 11462
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2135803725340148223",
+      "url": "https://x.com/MaheshBauti/status/2135803725340148223",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "MaheshBauti",
+        "name": "Mahesh Auti",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103848332259098624/gVLIhe1q_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-23T18:24:24.000Z",
+      "sort_at": "2026-12-23T22:03:45.000Z",
+      "text": "After using it just for a week, only thing i would say is:\n @getinfinitary is The BEST product of 2026\n\nkudos to @kunchenguid for building this.\n\nOne and only \"Command center\" you need to stare at now a days, possibilities of what u can do with custom panels is endless.",
+      "media": [
+        {
+          "id": "2135800914946805760",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaPjnb5b0AAuYwv.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3578,
+          "height": 2385
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135803725340148223",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 16,
+        "reposts": 4,
+        "likes": 109,
+        "quotes": 0,
+        "views": 6995
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
+    {
+      "id": "2135467975369265506",
+      "url": "https://x.com/uptime_dan/status/2135467975369265506",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "uptime_dan",
+        "name": "Dan",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126906349024096256/OVyPVsj3_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-22T20:10:15.000Z",
+      "sort_at": "2026-12-23T22:03:45.000Z",
+      "text": "I've lost count of how many ADEs, harnesses and orchestrators I've tried at this point, but there's something really refreshing about @getinfinitary.\n\nSend off a task, the card disappears. Send off another, same thing. They only pop back up when something needs my attention.\n\nThere's something about that clean, quiet workspace that just clicks with me. Absolutely loving the flow so far.",
+      "media": [
+        {
+          "id": "2135466930744201216",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaKz2_yaEAAy17k.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3024,
+          "height": 1898
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2135467975369265506",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 24,
+        "quotes": 0,
+        "views": 2150
+      },
+      "fetched_at": "2026-12-24T23:33:26.796Z"
+    },
     {
       "id": "2135279166182318521",
       "url": "https://x.com/kunchenguid/status/2135279166182318521",
@@ -3769,260 +4015,6 @@
         "likes": 15,
         "quotes": 0,
         "views": 2676
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2128216380533256478",
-      "url": "https://x.com/kunchenguid/status/2128216380533256478",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-02T19:55:00.000Z",
-      "sort_at": "2026-12-02T19:55:00.000Z",
-      "text": "i'm lowkey a little scared of newer LLMs getting faster without being wiser\n\nif that happens, they'll bring back problems and decisions that need our attention at a much higher volume",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2128216380533256478",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 24,
-        "reposts": 5,
-        "likes": 122,
-        "quotes": 1,
-        "views": 7767
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2128033127117533359",
-      "url": "https://x.com/zevtnax/status/2128033127117533359",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "zevtnax",
-        "name": "Mrigank Krishan",
-        "avatar_url": "https://pbs.twimg.com/profile_images/2103905350399459328/7sGd8_BV_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-02T07:46:49.000Z",
-      "sort_at": "2026-12-02T19:54:59.000Z",
-      "text": "Just tried @getinfinitary. Love the studio idea from @kunchenguid! It clubs together some great concepts I've been using myself in various ways:\n\n- an agent to orchestrate other agents, aka firstmate\n- an interactive UI instead of chat (Kun's lavish). Chat is very limited, especially with long tasks\n- a graph-based knowledge base\n- a durable task store\n- remote development. my workload is usually split across different machines.\n- the studio itself is buildable, e.g. just ask your agent to add a custom panel",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2128033127117533359",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 10,
-        "quotes": 0,
-        "views": 1868
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2128010400528802092",
-      "url": "https://x.com/kunchenguid/status/2128010400528802092",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-02T06:16:30.000Z",
-      "sort_at": "2026-12-02T06:16:30.000Z",
-      "text": "somehow people chose a terrible term “software factory” to describe the evolution that’s happening - it never excited me\n\na factory is a place to mass produce the same thing over and over again. is that what we’re building? hell no\n\nand i finally just found the right term to describe how we want to work with AI\n\nwe want a studio\n\na place that’s clean, quiet and peaceful. a place for artists and craftsmen to focus, to let their mind wander, to shape and express their vision, and bring it to life\n\nAI should help remove what’s unpleasant, boring, or noisy, not adding more to it\n\nif you feel sweaty all the time working with AI, perhaps it’s because you put yourself into a factory\n\nstop making a factory. it should be a studio",
-      "media": [],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2128010400528802092",
-      "is_note_tweet": true,
-      "lang": "en",
-      "metrics": {
-        "replies": 58,
-        "reposts": 16,
-        "likes": 360,
-        "quotes": 9,
-        "views": 16686
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127866049219743951",
-      "url": "https://x.com/kunchenguid/status/2127866049219743951",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-01T20:42:54.000Z",
-      "sort_at": "2026-12-01T20:42:54.000Z",
-      "text": "when this was first built, an early alpha user broke the app by prompting infinitary to make music of a special taste\n\nnow infinitary can generate hard techno without a problem",
-      "media": [],
-      "quote": null,
-      "reply_to_id": "2127863060773937565",
-      "thread_root_id": "2127863060773937565",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4,
-        "quotes": 0,
-        "views": 1477
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127849302785487342",
-      "url": "https://x.com/girlprog_/status/2127849302785487342",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "girlprog_",
-        "name": "girlProg",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1900924840061652992/2AD-RJ54_200x200.jpg"
-      },
-      "reposted_by": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "created_at": "2026-12-01T19:36:21.000Z",
-      "sort_at": "2026-12-01T20:42:53.000Z",
-      "text": "I must say i am loving @getinfinitary   \nTheres a lack of noise it feels. \nAmazing work @kunchenguid \nFirst of its kind!",
-      "media": [
-        {
-          "id": "2127849284720574465",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYejpo9WwAEZHQ4.jpg?name=orig",
-          "thumbnail_url": null,
-          "width": 2048,
-          "height": 2024
-        }
-      ],
-      "quote": null,
-      "reply_to_id": null,
-      "thread_root_id": "2127849302785487342",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 6,
-        "quotes": 0,
-        "views": 1516
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127863060773937565",
-      "url": "https://x.com/kunchenguid/status/2127863060773937565",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-01T20:31:02.000Z",
-      "sort_at": "2026-12-01T20:31:02.000Z",
-      "text": "a good agent harness should be able to procedurally generate its own ambient music, with beats aligned to your agent activities",
-      "media": [],
-      "quote": {
-        "id": "2127862357837967409",
-        "url": "https://x.com/getinfinitary/status/2127862357837967409",
-        "author": {
-          "screen_name": "getinfinitary",
-          "name": "Infinitary",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
-        },
-        "created_at": "2026-12-01T20:28:14.000Z",
-        "text": "did you know - \n\nInfinitary can play procedurally generated ambient music while you work, and you can also prompt your own music?",
-        "media": [
-          {
-            "id": "2127861838193078272",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127861838193078272/vid/avc1/1080x1350/JE8ry3wQ-vjtgw6s.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127861838193078272/img/nwYsxWMLdwZj-L0r.jpg",
-            "width": 1080,
-            "height": 1350,
-            "duration": 22.35
-          }
-        ]
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2127863060773937565",
-      "is_note_tweet": false,
-      "lang": "en",
-      "metrics": {
-        "replies": 11,
-        "reposts": 3,
-        "likes": 82,
-        "quotes": 0,
-        "views": 7013
-      },
-      "fetched_at": "2026-12-03T19:37:27.788Z"
-    },
-    {
-      "id": "2127844855535829304",
-      "url": "https://x.com/kunchenguid/status/2127844855535829304",
-      "creator": "kunchenguid",
-      "author": {
-        "screen_name": "kunchenguid",
-        "name": "Kun Chen",
-        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
-      },
-      "reposted_by": null,
-      "created_at": "2026-12-01T19:18:41.000Z",
-      "sort_at": "2026-12-01T19:18:41.000Z",
-      "text": "jeff bezos: here's a 1.1T param model. go nuts\n\nme:",
-      "media": [
-        {
-          "id": "2127844553843761152",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYefWREbYAAy576.png?name=orig",
-          "thumbnail_url": null,
-          "width": 811,
-          "height": 241
-        }
-      ],
-      "quote": {
-        "id": "2127828099622695164",
-        "url": "https://x.com/JeffBezos/status/2127828099622695164",
-        "author": {
-          "screen_name": "JeffBezos",
-          "name": "Jeff Bezos",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_200x200.jpg"
-        },
-        "created_at": "2026-12-01T18:12:06.000Z",
-        "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
-        "media": []
-      },
-      "reply_to_id": null,
-      "thread_root_id": "2127844855535829304",
-      "is_note_tweet": false,
-      "lang": "es",
-      "metrics": {
-        "replies": 111,
-        "reposts": 51,
-        "likes": 3213,
-        "quotes": 15,
-        "views": 271613
       },
       "fetched_at": "2026-12-03T19:37:27.788Z"
     }
