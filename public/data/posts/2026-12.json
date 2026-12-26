@@ -2,6 +2,55 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2136814772528325078",
+      "url": "https://x.com/niksdaemon/status/2136814772528325078",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "niksdaemon",
+        "name": "Nikko",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2135019811302494209/zTNy-5BD_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-26T13:21:56.000Z",
+      "sort_at": "2026-12-26T20:11:01.001Z",
+      "text": "@getinfinitary is the best harness I've ever used. I came from the legacy FirstMate CLI with herdr, and Infinitary solved most of its remaining problems. As a visual guy, it's easy to understand and fast to ship with. Thank you so much for this, @kunchenguid. This  is a legend!",
+      "media": [
+        {
+          "id": "2136814761396649984",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Had9tEPbwAAGTGr.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "id": "2136814767436378112",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Had9tavasAAPlEb.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1920,
+          "height": 1032
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2136814772528325078",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 1001
+      },
+      "fetched_at": "2026-12-26T20:11:01.001Z"
+    },
+    {
       "id": "2136733700419138029",
       "url": "https://x.com/maiarowsky/status/2136733700419138029",
       "creator": "kunchenguid",
