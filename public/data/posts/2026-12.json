@@ -2,6 +2,106 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2136520212476502345",
+      "url": "https://x.com/kunchenguid/status/2136520212476502345",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-25T17:51:27.000Z",
+      "sort_at": "2026-12-25T17:51:27.000Z",
+      "text": "what are you building with @getinfinitary? what do you like about it over other tools? how have you customized it?\n\npost a screenshot, video, or tell your story! \n\nlet’s make this thread an inspiration for each other and folks who haven’t used infinitary yet to try something new over the holidays",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2136520212476502345",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 11,
+        "reposts": 4,
+        "likes": 53,
+        "quotes": 1,
+        "views": 5996
+      },
+      "fetched_at": "2026-12-26T01:17:28.861Z"
+    },
+    {
+      "id": "2136372767805370508",
+      "url": "https://x.com/kunchenguid/status/2136372767805370508",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-25T08:05:34.000Z",
+      "sort_at": "2026-12-25T08:05:34.000Z",
+      "text": "merry xmas everyone! 🥳 a big release to go with the holidays\n\n- persistent mode for astra\n- multiple github accounts\n- built-in runbook to self-improve your setup\n- \"always allow\" this time for real\n- 500+ improvements along the way",
+      "media": [],
+      "quote": {
+        "id": "2136369060283924762",
+        "url": "https://x.com/getinfinitary/status/2136369060283924762",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-25T07:50:50.000Z",
+        "text": "Infinitary 0.8.21 is out: 583 changes shipped since 0.8.20.\n\n– Self-improvement: weekly reviews that propose changes to your setup\n– Persistent reasoning for GPT crewmates\n– Sign in to GitHub with more than one account\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-21/",
+        "media": [
+          {
+            "id": "2136369054768320512",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaXoVhqaUAAt-N3.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2136369056483876864",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaXoVoDboAA22di.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 744,
+            "height": 372
+          },
+          {
+            "id": "2136369057662423041",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaXoVsca0AEheVe.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1047,
+            "height": 466
+          },
+          {
+            "id": "2136369058937487360",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaXoVxMawAANuHU.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1064,
+            "height": 532
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2136372767805370508",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 14,
+        "reposts": 3,
+        "likes": 131,
+        "quotes": 1,
+        "views": 6528
+      },
+      "fetched_at": "2026-12-26T01:17:28.861Z"
+    },
+    {
       "id": "2136191341193494923",
       "url": "https://x.com/kunchenguid/status/2136191341193494923",
       "creator": "kunchenguid",
