@@ -2,6 +2,147 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2136733700419138029",
+      "url": "https://x.com/maiarowsky/status/2136733700419138029",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "maiarowsky",
+        "name": "Jarek Macioszek",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2059561031165267969/Ysf0O2iB_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-26T07:59:47.000Z",
+      "sort_at": "2026-12-26T08:46:02.393Z",
+      "text": "I was on the fence for the past few weeks, mostly because there's no Android app. Infinitary is truly revolutionary. I started using it yesterday and it just clicked. I just realised I'd been trying to build something similar myself to keep track of all my threads. This tool solves my biggest pain points when running Firstmate with 20-30 crewmates at times. Infinitary by @kunchenguid is the best harness out there. People are missing out big time.",
+      "media": [
+        {
+          "id": "2136732567386681344",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hacy8vsXcAAa1K7.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 3600,
+          "height": 2258
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2136733700419138029",
+      "is_note_tweet": true,
+      "lang": "en",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 361
+      },
+      "fetched_at": "2026-12-26T08:46:02.393Z"
+    },
+    {
+      "id": "2136696607475441990",
+      "url": "https://x.com/kunchenguid/status/2136696607475441990",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-26T05:32:23.000Z",
+      "sort_at": "2026-12-26T05:32:23.000Z",
+      "text": "anthropic's 2x holiday quota is a trap\n\nnow that i'm shipping 2x, i can't go back to 1x\n\nwhen the holidays are over, i might just have to buy more subs - trapped!",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2136696607475441990",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 31,
+        "reposts": 3,
+        "likes": 132,
+        "quotes": 0,
+        "views": 4786
+      },
+      "fetched_at": "2026-12-26T08:46:02.393Z"
+    },
+    {
+      "id": "2136657930074399112",
+      "url": "https://x.com/kunchenguid/status/2136657930074399112",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-26T02:58:42.000Z",
+      "sort_at": "2026-12-26T02:58:42.000Z",
+      "text": "merry christmas x2 🥳 here are 200+ improvements since midnight",
+      "media": [],
+      "quote": {
+        "id": "2136655627766399391",
+        "url": "https://x.com/getinfinitary/status/2136655627766399391",
+        "author": {
+          "screen_name": "getinfinitary",
+          "name": "Infinitary",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+        },
+        "created_at": "2026-12-26T02:49:33.000Z",
+        "text": "Infinitary 0.8.22 is out: 212 changes shipped since 0.8.21.\n\n– Compare Before and After on a merge card with a slider\n– Get cleaner screens with the new Clean UI runbook\n– Choose the model that critiques a plan or reviews a change\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-22/",
+        "media": [
+          {
+            "id": "2136655621969899520",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Habs97rbcAAMGrV.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "id": "2136655623756599296",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Habs-CVaUAAgNOr.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 757,
+            "height": 379
+          },
+          {
+            "id": "2136655625153343488",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Habs-Hia8AA47Q8.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1264,
+            "height": 632
+          },
+          {
+            "id": "2136655626331979776",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Habs-L7bgAAZaH3.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1200,
+            "height": 785
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2136657930074399112",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 4,
+        "reposts": 1,
+        "likes": 44,
+        "quotes": 0,
+        "views": 3096
+      },
+      "fetched_at": "2026-12-26T08:46:02.393Z"
+    },
+    {
       "id": "2136520212476502345",
       "url": "https://x.com/kunchenguid/status/2136520212476502345",
       "creator": "kunchenguid",
