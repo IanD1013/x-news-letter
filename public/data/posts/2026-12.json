@@ -2,6 +2,305 @@
   "month": "2026-12",
   "posts": [
     {
+      "id": "2137976953789448228",
+      "url": "https://x.com/eddykang06/status/2137976953789448228",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "eddykang06",
+        "name": "Eddy Kang",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2132279717696839680/UOqBMWZZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-29T18:20:02.000Z",
+      "sort_at": "2026-12-29T21:17:19.859Z",
+      "text": "recently started using @getinfinitary as my agent workspace, and it's a complete gamechanger! it has made my engineering workflow insanely efficient and low-friction, and coordinating multiple projects is super smooth with the built-in \"firstmate\" agent.\n\nwould highly recommend!",
+      "media": [
+        {
+          "id": "2137976499051376640",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaueTGQXMAAYUoF.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1872,
+          "height": 1044
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2137976953789448228",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 4,
+        "quotes": 0,
+        "views": 557
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137827199252349355",
+      "url": "https://x.com/kunchenguid/status/2137827199252349355",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-29T08:24:57.000Z",
+      "sort_at": "2026-12-29T08:24:57.000Z",
+      "text": "step 1. watermark claude response with no user consent\nstep 2. fingerprint and upload user PII\nstep 3. get caught\nstep 4. ask claude to apologize\nstep 5. get caught again because claude’s writing is watermarked \n\n[insert the fell from bike meme]",
+      "media": [
+        {
+          "id": "2137827195859193856",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HasWgghbUAArNRu.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1039,
+          "height": 851
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2137827199252349355",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 43,
+        "reposts": 66,
+        "likes": 994,
+        "quotes": 14,
+        "views": 36757
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137809933660029055",
+      "url": "https://x.com/kunchenguid/status/2137809933660029055",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-29T07:16:21.000Z",
+      "sort_at": "2026-12-29T07:16:21.000Z",
+      "text": "using agents feels like being a parent\n\nevery couple of weeks, you find yourself a bit less useful\n\nat some point the only thing you do is paying money",
+      "media": [],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2137809933660029055",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 50,
+        "reposts": 16,
+        "likes": 292,
+        "quotes": 3,
+        "views": 9492
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137755368445133117",
+      "url": "https://x.com/kunchenguid/status/2137755368445133117",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-29T03:39:32.000Z",
+      "sort_at": "2026-12-29T03:39:32.000Z",
+      "text": "the brutal reality is that most people on social media hotly debating \"what's the moat\" don't have anything worth moating\n\nthe ability to figure out what's worth moating is the moat",
+      "media": [],
+      "quote": {
+        "id": "2137204317094551690",
+        "url": "https://x.com/bhalligan/status/2137204317094551690",
+        "author": {
+          "screen_name": "bhalligan",
+          "name": "Brian Halligan",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1991661626848591872/QZUSqKlj_200x200.jpg"
+        },
+        "created_at": "2026-12-27T15:09:51.000Z",
+        "text": "Distribution is the moat",
+        "media": []
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2137755368445133117",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 19,
+        "reposts": 1,
+        "likes": 77,
+        "quotes": 1,
+        "views": 6914
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137741947410559296",
+      "url": "https://x.com/kunchenguid/status/2137741947410559296",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "reposted_by": null,
+      "created_at": "2026-12-29T02:46:12.000Z",
+      "sort_at": "2026-12-29T02:46:12.000Z",
+      "text": "there's probably a psychological reason here\n\n\"high\" is the first level that emotionally feels like \"yes i do care\"\n\ni bet if we rebrand medium to high, then a lot more people will be running what medium is today 😄",
+      "media": [],
+      "quote": {
+        "id": "2137557713072902209",
+        "url": "https://x.com/AdamHoltererer/status/2137557713072902209",
+        "author": {
+          "screen_name": "AdamHoltererer",
+          "name": "Adam Holter",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2135821565757366272/72ixblwC_200x200.jpg"
+        },
+        "created_at": "2026-12-28T14:34:07.000Z",
+        "text": "High is the most popular effort on every model\n\nEven though Sonnet high gets Pareto mogged by Opus low",
+        "media": [
+          {
+            "id": "2137557707997446144",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaohaQAWAAANYyP.jpg?name=orig",
+            "thumbnail_url": null,
+            "width": 1080,
+            "height": 1300
+          }
+        ]
+      },
+      "reply_to_id": null,
+      "thread_root_id": "2137741947410559296",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 11,
+        "reposts": 3,
+        "likes": 40,
+        "quotes": 0,
+        "views": 6394
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137678670223614190",
+      "url": "https://x.com/getinfinitary/status/2137678670223614190",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "getinfinitary",
+        "name": "Infinitary",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2126840698112819201/ZZnZ3bOZ_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-28T22:34:45.000Z",
+      "sort_at": "2026-12-29T02:46:11.000Z",
+      "text": "Infinitary 0.8.23 is out: 490 changes shipped since 0.8.22.\n\n– Give your own theme its own look\n– Find and add runbooks and panels people share in Community\n– Your crew makes short videos with your Grok subscription\n\nFull release notes: https://docs.getinfinitary.com/whats-new/0-8-23/",
+      "media": [
+        {
+          "id": "2137678664443777024",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaqPa14aUAAcT-V.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "id": "2137678666029277184",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaqPa7ybIAAlpEU.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "id": "2137678667321106432",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaqPbAma4AAbNdi.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 969,
+          "height": 485
+        },
+        {
+          "id": "2137678668730368000",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaqPbF2agAA-ZrC.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 1064,
+          "height": 532
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2137678670223614190",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 7,
+        "reposts": 4,
+        "likes": 41,
+        "quotes": 0,
+        "views": 2760
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
+      "id": "2137649541453344961",
+      "url": "https://x.com/curiousoffice/status/2137649541453344961",
+      "creator": "kunchenguid",
+      "author": {
+        "screen_name": "curiousoffice",
+        "name": "Kelly Smith",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1490428936248979457/upqYGpvq_200x200.jpg"
+      },
+      "reposted_by": {
+        "screen_name": "kunchenguid",
+        "name": "Kun Chen",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1946076752024895489/ScNir1Fy_200x200.jpg"
+      },
+      "created_at": "2026-12-28T20:39:00.000Z",
+      "sort_at": "2026-12-29T02:46:11.000Z",
+      "text": "@getinfinitary is worth trying if you manage many projects and use multiple LLMs as part of your workflow.   It's a great way to stay organized with tons of agents running concurrently.",
+      "media": [
+        {
+          "id": "2137649148333846528",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hap0kxza8AA7thX.jpg?name=orig",
+          "thumbnail_url": null,
+          "width": 2888,
+          "height": 2414
+        }
+      ],
+      "quote": null,
+      "reply_to_id": null,
+      "thread_root_id": "2137649541453344961",
+      "is_note_tweet": false,
+      "lang": "en",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 5,
+        "quotes": 0,
+        "views": 1027
+      },
+      "fetched_at": "2026-12-29T21:17:19.859Z"
+    },
+    {
       "id": "2137392452910940369",
       "url": "https://x.com/getinfinitary/status/2137392452910940369",
       "creator": "kunchenguid",
